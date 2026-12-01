@@ -1,0 +1,77 @@
+{
+  "task": "driftsmelding",
+  "checks": {
+    "typecheck": {
+      "status": "pass",
+      "findings": []
+    },
+    "build": {
+      "status": "pass",
+      "findings": []
+    },
+    "guardrails": {
+      "status": "pass",
+      "findings": []
+    },
+    "a11y": {
+      "status": "pass",
+      "findings": []
+    },
+    "acceptance": {
+      "status": "pass",
+      "findings": []
+    }
+  },
+  "passedAll": true,
+  "acceptance": [
+    {
+      "id": "heading",
+      "status": "pass"
+    },
+    {
+      "id": "fault-heading",
+      "status": "pass"
+    },
+    {
+      "id": "fault-details",
+      "status": "pass"
+    },
+    {
+      "id": "help-link",
+      "status": "pass"
+    },
+    {
+      "id": "still-down",
+      "status": "pass"
+    },
+    {
+      "id": "fixed",
+      "status": "pass"
+    },
+    {
+      "id": "focus-stays",
+      "status": "pass"
+    },
+    {
+      "id": "latest-message-only",
+      "status": "pass"
+    },
+    {
+      "id": "ok",
+      "status": "pass"
+    },
+    {
+      "id": "ok-check-again",
+      "status": "pass"
+    }
+  ],
+  "report": {
+    "vardeComponents": 14,
+    "rawElements": 0,
+    "guardrailFindingsByRule": {},
+    "consoleProblems": {
+      "count": 0,
+      "messages": []
+    }
+  }
+}

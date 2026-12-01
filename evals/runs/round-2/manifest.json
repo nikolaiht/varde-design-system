@@ -1,0 +1,293 @@
+{
+  "round": "round-2",
+  "date": "2026-12-01",
+  "model": "claude-opus-5-5",
+  "effort": "medium",
+  "limits": {
+    "maxTurns": 80,
+    "maxMinutes": 15,
+    "maxCostUsd": 2
+  },
+  "sdkVersion": "0.3.332",
+  "claudeCodeVersion": "2.1.332",
+  "commit": "1918e2ab3d05ade69ebc50e851ae5e1b15cc137e",
+  "snapshotHash": "d18ca158c8ce31fe024503386415960f9af3aa926045c45fb76f5781f6851a6f",
+  "agentFacingHash": "c4764d002d8c67dddab996a0c3e11b3eb1b6fef037032500494e3c886e445f8c",
+  "arms": {
+    "baseline": {
+      "workspaceHash": "b55cd55a09acd8802a3d1f80d1d3baca0b9a183bcc0b9e22f52de14aee2e3960"
+    },
+    "agent-layer": {
+      "workspaceHash": "37496ca0c9c01cda292bf2dd77e5f5bd7e44167919b5190b4b7e83c950610cfa"
+    }
+  },
+  "tasks": [
+    "abonnement-oversikt",
+    "dataforbruk",
+    "betalingsinfo",
+    "bytt-abonnement",
+    "si-opp",
+    "familie",
+    "driftsmelding",
+    "faktura-liste",
+    "tjenester",
+    "sim-bestilling"
+  ],
+  "runsPerCell": 2,
+  "maxRoundUsd": 19,
+  "preflight": {
+    "ok": true,
+    "problems": [],
+    "claudeCodeVersion": "2.1.332",
+    "arms": {
+      "baseline": {
+        "skills": [
+          "deep-research",
+          "design",
+          "design-sync",
+          "dataviz",
+          "update-config",
+          "verify",
+          "debug",
+          "code-review",
+          "simplify",
+          "batch",
+          "fewer-permission-prompts",
+          "doctor",
+          "loop",
+          "claude-api",
+          "workflow-authoring",
+          "run",
+          "run-skill-generator",
+          "plugin-authoring"
+        ],
+        "mcpServers": [],
+        "tools": [
+          "AskUserQuestion",
+          "Bash",
+          "CronCreate",
+          "CronDelete",
+          "CronList",
+          "DesignSync",
+          "Edit",
+          "EnterPlanMode",
+          "EnterWorktree",
+          "ExitPlanMode",
+          "ExitWorktree",
+          "ListAgents",
+          "Monitor",
+          "PushNotification",
+          "Read",
+          "ReportFindings",
+          "ScheduleWakeup",
+          "SendMessage",
+          "Skill",
+          "TaskStop",
+          "ToolSearch",
+          "Workflow",
+          "Write"
+        ],
+        "instructionsLoaded": false,
+        "models": [
+          "claude-opus-5-5"
+        ],
+        "costUsd": 0.114433,
+        "workspaceHash": "b55cd55a09acd8802a3d1f80d1d3baca0b9a183bcc0b9e22f52de14aee2e3960"
+      },
+      "agent-layer": {
+        "skills": [
+          "build-varde-screen",
+          "deep-research",
+          "design",
+          "design-sync",
+          "dataviz",
+          "update-config",
+          "verify",
+          "debug",
+          "code-review",
+          "simplify",
+          "batch",
+          "fewer-permission-prompts",
+          "doctor",
+          "loop",
+          "claude-api",
+          "workflow-authoring",
+          "run",
+          "run-skill-generator",
+          "plugin-authoring"
+        ],
+        "mcpServers": [
+          {
+            "name": "varde",
+            "status": "connected"
+          }
+        ],
+        "tools": [
+          "AskUserQuestion",
+          "Bash",
+          "CronCreate",
+          "CronDelete",
+          "CronList",
+          "DesignSync",
+          "Edit",
+          "EnterPlanMode",
+          "EnterWorktree",
+          "ExitPlanMode",
+          "ExitWorktree",
+          "ListAgents",
+          "Monitor",
+          "PushNotification",
+          "Read",
+          "ReportFindings",
+          "ScheduleWakeup",
+          "SendMessage",
+          "Skill",
+          "TaskStop",
+          "ToolSearch",
+          "Workflow",
+          "Write",
+          "mcp__varde__check_code",
+          "mcp__varde__get_component",
+          "mcp__varde__list_components",
+          "mcp__varde__search_tokens"
+        ],
+        "instructionsLoaded": true,
+        "models": [
+          "claude-opus-5-5"
+        ],
+        "costUsd": 0.123668,
+        "workspaceHash": "37496ca0c9c01cda292bf2dd77e5f5bd7e44167919b5190b4b7e83c950610cfa"
+      }
+    }
+  },
+  "resumed": [],
+  "cost": {
+    "preflightUsd": [
+      0.114433,
+      0.123668
+    ],
+    "attemptsUsd": {
+      "abonnement-oversikt/baseline/1": [
+        0.39934320000000006
+      ],
+      "abonnement-oversikt/baseline/2": [
+        0.41823830000000006
+      ],
+      "abonnement-oversikt/agent-layer/1": [
+        0.35305269999999994
+      ],
+      "abonnement-oversikt/agent-layer/2": [
+        0.4510543
+      ],
+      "dataforbruk/baseline/1": [
+        0.6065033999999999
+      ],
+      "dataforbruk/baseline/2": [
+        0.48584800000000006
+      ],
+      "dataforbruk/agent-layer/1": [
+        0.35863459999999997
+      ],
+      "dataforbruk/agent-layer/2": [
+        0.4133658
+      ],
+      "betalingsinfo/baseline/2": [
+        0.3599955999999999
+      ],
+      "betalingsinfo/baseline/1": [
+        0.43277280000000007
+      ],
+      "betalingsinfo/agent-layer/2": [
+        0.3526646000000001
+      ],
+      "betalingsinfo/agent-layer/1": [
+        0.368617
+      ],
+      "bytt-abonnement/baseline/1": [
+        0.5460969000000001
+      ],
+      "bytt-abonnement/baseline/2": [
+        0.5724343999999999
+      ],
+      "bytt-abonnement/agent-layer/1": [
+        0.36619090000000004
+      ],
+      "bytt-abonnement/agent-layer/2": [
+        0.4136733
+      ],
+      "si-opp/baseline/1": [
+        0.5515079
+      ],
+      "si-opp/baseline/2": [
+        0.45439539999999995
+      ],
+      "si-opp/agent-layer/1": [
+        0.4702621
+      ],
+      "si-opp/agent-layer/2": [
+        0.405398
+      ],
+      "familie/baseline/1": [
+        0.4011064000000001
+      ],
+      "familie/baseline/2": [
+        0.5064498
+      ],
+      "familie/agent-layer/1": [
+        0.44224690000000005
+      ],
+      "familie/agent-layer/2": [
+        0.46843540000000006
+      ],
+      "driftsmelding/baseline/1": [
+        0.39997810000000006
+      ],
+      "driftsmelding/baseline/2": [
+        0.42412950000000005
+      ],
+      "driftsmelding/agent-layer/1": [
+        0.37920970000000004
+      ],
+      "driftsmelding/agent-layer/2": [
+        0.3930014999999999
+      ],
+      "faktura-liste/baseline/1": [
+        0.6444688000000001
+      ],
+      "faktura-liste/baseline/2": [
+        0.5159356
+      ],
+      "faktura-liste/agent-layer/1": [
+        0.5388390000000001
+      ],
+      "faktura-liste/agent-layer/2": [
+        0.5803524999999999
+      ],
+      "tjenester/baseline/2": [
+        0.4507678
+      ],
+      "tjenester/baseline/1": [
+        0.6162878
+      ],
+      "tjenester/agent-layer/1": [
+        0.34330419999999995
+      ],
+      "tjenester/agent-layer/2": [
+        0.3386388
+      ],
+      "sim-bestilling/baseline/1": [
+        0.4996651000000001
+      ],
+      "sim-bestilling/baseline/2": [
+        0.4662833
+      ],
+      "sim-bestilling/agent-layer/1": [
+        0.4172219
+      ],
+      "sim-bestilling/agent-layer/2": [
+        0.40985540000000004
+      ]
+    },
+    "totalUsd": 18.254328
+  }
+}

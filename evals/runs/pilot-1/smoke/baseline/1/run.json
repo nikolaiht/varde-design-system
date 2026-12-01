@@ -1,0 +1,28 @@
+{
+  "round": "pilot-1",
+  "task": "smoke",
+  "arm": "baseline",
+  "n": 1,
+  "outcome": "completed",
+  "attempts": 1,
+  "modelRequested": "claude-fable-5-2",
+  "modelsReported": [
+    "claude-fable-5-2"
+  ],
+  "modelsThatWorked": [
+    "claude-fable-5-2"
+  ],
+  "sdkVersion": "0.3.332",
+  "claudeCodeVersion": "2.1.332",
+  "date": "2026-12-01",
+  "turns": 25,
+  "durationMs": 59401,
+  "costUsd": 0.6633547000000002,
+  "apiRetries": 0,
+  "rateLimitWaits": 0,
+  "mcpCalls": 0,
+  "skillCalls": 0,
+  "deniedToolCalls": 1,
+  "reachesOutside": [],
+  "workspaceHash": "b714c41769b2fec5babd9a58889b539b3daa3d29aa906ad4dc34c334ee0efb5e"
+}

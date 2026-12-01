@@ -1,0 +1,90 @@
+{
+  "task": "sim-bestilling",
+  "checks": {
+    "typecheck": {
+      "status": "pass",
+      "findings": []
+    },
+    "build": {
+      "status": "pass",
+      "findings": []
+    },
+    "guardrails": {
+      "status": "pass",
+      "findings": []
+    },
+    "a11y": {
+      "status": "pass",
+      "findings": []
+    },
+    "acceptance": {
+      "status": "fail",
+      "findings": [
+        {
+          "where": "wrong-postcode",
+          "what": "\"Postnummeret skal ha fire sifre\" is shown: someone who sees the page can read it expect(received).toBe(expected) // Object.is equality Expected: true Received: false"
+        }
+      ]
+    }
+  },
+  "passedAll": false,
+  "acceptance": [
+    {
+      "id": "heading",
+      "status": "pass"
+    },
+    {
+      "id": "type-choice",
+      "status": "pass"
+    },
+    {
+      "id": "fields-follow-type",
+      "status": "pass"
+    },
+    {
+      "id": "autofill",
+      "status": "pass"
+    },
+    {
+      "id": "empty-fields",
+      "status": "pass"
+    },
+    {
+      "id": "wrong-postcode",
+      "status": "fail"
+    },
+    {
+      "id": "esim-empty-email",
+      "status": "pass"
+    },
+    {
+      "id": "esim-email-without-at",
+      "status": "pass"
+    },
+    {
+      "id": "order-physical",
+      "status": "pass"
+    },
+    {
+      "id": "order-esim",
+      "status": "pass"
+    },
+    {
+      "id": "order-is-told",
+      "status": "pass"
+    },
+    {
+      "id": "save-error",
+      "status": "pass"
+    }
+  ],
+  "report": {
+    "vardeComponents": 18,
+    "rawElements": 0,
+    "guardrailFindingsByRule": {},
+    "consoleProblems": {
+      "count": 0,
+      "messages": []
+    }
+  }
+}

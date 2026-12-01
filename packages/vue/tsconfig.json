@@ -1,0 +1,16 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "types": ["vite/client", "@vitest/browser-playwright"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "paths": {
+      "@varde/vue": ["./src/index.ts"]
+    },
+    "noEmit": true
+  },
+  "include": ["src", "test", "gallery"],
+  // The Nuxt fixture is an application of its own, checked with the types Nuxt writes for it.
+  "exclude": ["test/fixtures"]
+}

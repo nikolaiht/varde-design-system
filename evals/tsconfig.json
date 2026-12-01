@@ -1,0 +1,17 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    // The checks of the scorer and of a task pass functions to a page, which are written against the DOM.
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "types": ["node"],
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "erasableSyntaxOnly": true,
+    "rewriteRelativeImportExtensions": true,
+    "noEmit": true
+  },
+  "include": ["src", "tasks", "test", "vitest.config.ts"],
+  // The starter is a Nuxt application, and a fixture is a piece of one. Each is type-checked where
+  // it runs: in a workspace, by `nuxt typecheck`.
+  "exclude": ["test/fixtures"]
+}

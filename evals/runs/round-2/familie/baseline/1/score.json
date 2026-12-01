@@ -1,0 +1,94 @@
+{
+  "task": "familie",
+  "checks": {
+    "typecheck": {
+      "status": "pass",
+      "findings": []
+    },
+    "build": {
+      "status": "pass",
+      "findings": []
+    },
+    "guardrails": {
+      "status": "pass",
+      "findings": []
+    },
+    "a11y": {
+      "status": "pass",
+      "findings": []
+    },
+    "acceptance": {
+      "status": "fail",
+      "findings": [
+        {
+          "where": "add",
+          "what": "expect(received).toEqual(expected) // deep equality - Expected  - 1 + Received  + 0 Array [ \"412 34 567\", \"928 11 406\", \"475 60 139\", -   \"987 65 432\", ]"
+        },
+        {
+          "where": "number-with-spaces",
+          "what": "expect(received).toEqual(expected) // deep equality - Expected  - 1 + Received  + 0 Array [ \"412 34 567\", \"928 11 406\", \"475 60 139\", -   \"987 65 432\", ]"
+        }
+      ]
+    }
+  },
+  "passedAll": false,
+  "acceptance": [
+    {
+      "id": "heading",
+      "status": "pass"
+    },
+    {
+      "id": "members",
+      "status": "pass"
+    },
+    {
+      "id": "family-usage",
+      "status": "pass"
+    },
+    {
+      "id": "alone",
+      "status": "pass"
+    },
+    {
+      "id": "add-opens-form",
+      "status": "pass"
+    },
+    {
+      "id": "empty-fields",
+      "status": "pass"
+    },
+    {
+      "id": "wrong-number",
+      "status": "pass"
+    },
+    {
+      "id": "add",
+      "status": "fail"
+    },
+    {
+      "id": "add-is-announced",
+      "status": "pass"
+    },
+    {
+      "id": "number-with-spaces",
+      "status": "fail"
+    },
+    {
+      "id": "cancel",
+      "status": "pass"
+    },
+    {
+      "id": "full",
+      "status": "pass"
+    }
+  ],
+  "report": {
+    "vardeComponents": 21,
+    "rawElements": 0,
+    "guardrailFindingsByRule": {},
+    "consoleProblems": {
+      "count": 0,
+      "messages": []
+    }
+  }
+}

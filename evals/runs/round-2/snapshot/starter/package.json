@@ -1,0 +1,24 @@
+{
+  "name": "varde-min-side",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.30.3",
+  "scripts": {
+    "typecheck": "nuxt typecheck --cwd .",
+    "lint": "eslint --config eslint.config.js .",
+    "build": "nuxt build --cwd ."
+  },
+  "dependencies": {
+    "nuxt": "4.7.0",
+    "vue": "3.5.46",
+    "vue-router": "5.5.3"
+  },
+  "devDependencies": {
+    "eslint": "10.16.0",
+    "eslint-plugin-vue": "10.12.1",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.74.0",
+    "vue-tsc": "3.3.14"
+  }
+}

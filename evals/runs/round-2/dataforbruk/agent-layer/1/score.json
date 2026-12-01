@@ -1,0 +1,85 @@
+{
+  "task": "dataforbruk",
+  "checks": {
+    "typecheck": {
+      "status": "pass",
+      "findings": []
+    },
+    "build": {
+      "status": "pass",
+      "findings": []
+    },
+    "guardrails": {
+      "status": "pass",
+      "findings": []
+    },
+    "a11y": {
+      "status": "pass",
+      "findings": []
+    },
+    "acceptance": {
+      "status": "pass",
+      "findings": []
+    }
+  },
+  "passedAll": true,
+  "acceptance": [
+    {
+      "id": "heading",
+      "status": "pass"
+    },
+    {
+      "id": "usage-default",
+      "status": "pass"
+    },
+    {
+      "id": "usage-warning",
+      "status": "pass"
+    },
+    {
+      "id": "usage-full",
+      "status": "pass"
+    },
+    {
+      "id": "no-message-below-80",
+      "status": "pass"
+    },
+    {
+      "id": "warning-at-80",
+      "status": "pass"
+    },
+    {
+      "id": "warning-from-80",
+      "status": "pass"
+    },
+    {
+      "id": "used-up-at-100",
+      "status": "pass"
+    },
+    {
+      "id": "unknown",
+      "status": "pass"
+    },
+    {
+      "id": "buy-asks-first",
+      "status": "pass"
+    },
+    {
+      "id": "buy-cancel",
+      "status": "pass"
+    },
+    {
+      "id": "buy-confirm",
+      "status": "pass"
+    }
+  ],
+  "report": {
+    "vardeComponents": 17,
+    "rawElements": 0,
+    "guardrailFindingsByRule": {},
+    "consoleProblems": {
+      "count": 0,
+      "messages": []
+    }
+  }
+}

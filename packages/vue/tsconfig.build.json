@@ -1,0 +1,16 @@
+{
+  // The declarations of the published package: `vue-tsc` writes a `.d.ts` beside each file
+  // `vite build` bundled, and a `.vue.d.ts` for each component.
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "declaration": true,
+    "emitDeclarationOnly": true,
+    "rootDir": "src",
+    "outDir": "dist"
+  },
+  "include": ["src"],
+  // The meta files, and the type they are written to, are for `@varde/agent`, which reads them
+  // from the source. Nothing of them is published with this package.
+  "exclude": ["src/**/*.test.ts", "src/**/*.test-d.ts", "src/**/examples", "src/**/*.meta.ts", "src/internal/meta.ts"]
+}

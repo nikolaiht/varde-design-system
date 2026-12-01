@@ -1,0 +1,10 @@
+# For a static host that reads this file (Netlify, Cloudflare Pages). On another host, set the
+# same two headers for /runs/ in its own configuration.
+#
+# A run's screen is shown in a frame with `sandbox="allow-scripts"`, which gives it an origin of
+# its own, so its scripts and styles are requests from another origin: the first header lets them
+# load. The second puts the same sandbox on a run's page when it is opened outside a frame, so
+# code an agent wrote never runs in the origin of the site.
+/runs/*
+  Access-Control-Allow-Origin: *
+  Content-Security-Policy: sandbox allow-scripts

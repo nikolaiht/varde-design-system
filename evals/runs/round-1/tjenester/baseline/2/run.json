@@ -1,0 +1,29 @@
+{
+  "round": "round-1",
+  "task": "tjenester",
+  "arm": "baseline",
+  "n": 2,
+  "outcome": "completed",
+  "attempts": 1,
+  "modelRequested": "claude-opus-5-5",
+  "effort": "medium",
+  "modelsReported": [
+    "claude-opus-5-5"
+  ],
+  "modelsThatWorked": [
+    "claude-opus-5-5"
+  ],
+  "sdkVersion": "0.3.332",
+  "claudeCodeVersion": "2.1.332",
+  "date": "2026-12-01",
+  "turns": 23,
+  "durationMs": 122832,
+  "costUsd": 0.5348142,
+  "apiRetries": 0,
+  "rateLimitWaits": 0,
+  "mcpCalls": 0,
+  "skillCalls": 0,
+  "deniedToolCalls": 2,
+  "reachesOutside": [],
+  "workspaceHash": "704f47ec1c291d4fc4151bdd54d221c16f32b8f70a7db666736958d053b568e7"
+}

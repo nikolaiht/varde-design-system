@@ -1,0 +1,85 @@
+{
+  "task": "faktura-liste",
+  "checks": {
+    "typecheck": {
+      "status": "pass",
+      "findings": []
+    },
+    "build": {
+      "status": "pass",
+      "findings": []
+    },
+    "guardrails": {
+      "status": "pass",
+      "findings": []
+    },
+    "a11y": {
+      "status": "pass",
+      "findings": []
+    },
+    "acceptance": {
+      "status": "pass",
+      "findings": []
+    }
+  },
+  "passedAll": true,
+  "acceptance": [
+    {
+      "id": "heading",
+      "status": "pass"
+    },
+    {
+      "id": "invoices",
+      "status": "pass"
+    },
+    {
+      "id": "statuses",
+      "status": "pass"
+    },
+    {
+      "id": "overdue-notice",
+      "status": "pass"
+    },
+    {
+      "id": "none-overdue",
+      "status": "pass"
+    },
+    {
+      "id": "pay-buttons",
+      "status": "pass"
+    },
+    {
+      "id": "pay-asks",
+      "status": "pass"
+    },
+    {
+      "id": "pay-cancel",
+      "status": "pass"
+    },
+    {
+      "id": "pay-confirm",
+      "status": "pass"
+    },
+    {
+      "id": "pay-is-announced",
+      "status": "pass"
+    },
+    {
+      "id": "notice-follows",
+      "status": "pass"
+    },
+    {
+      "id": "empty",
+      "status": "pass"
+    }
+  ],
+  "report": {
+    "vardeComponents": 15,
+    "rawElements": 0,
+    "guardrailFindingsByRule": {},
+    "consoleProblems": {
+      "count": 0,
+      "messages": []
+    }
+  }
+}

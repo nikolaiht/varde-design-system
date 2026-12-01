@@ -1,0 +1,16 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2023"],
+    "types": ["node"],
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "erasableSyntaxOnly": true,
+    "rewriteRelativeImportExtensions": true,
+    "noEmit": true
+  },
+  "include": ["src", "scripts", "test", "vitest.config.ts"],
+  // The fixture components are a Vue project of their own, checked by `vue-tsc` with the
+  // `tsconfig.json` that is in the directory.
+  "exclude": ["test/fixtures"]
+}

@@ -1,0 +1,148 @@
+name: CI
+
+# A push to `main`, and every pull request. A push to another branch is not a trigger, so a
+# branch with a pull request open runs once, not twice.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+# Reads the repository and nothing else. No secret is used and nothing is published.
+permissions:
+  contents: read
+
+# A newer push to the same branch or pull request replaces the run in progress.
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+# The jobs run the targets of `make verify`, shared out so that they run side by side and a
+# failure names what failed: the quick checks, the gallery checks in each engine, the Nuxt
+# fixture, the site, the tests of the eval harness (the check of the README's numbers among them), and
+# the stored rounds of the eval scored again. Nothing
+# is retried.
+jobs:
+  checks:
+    name: Lint, typecheck, build, Vitest, guardrails
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup
+        with:
+          browsers: chromium
+      - run: make lint
+      - run: make typecheck
+      - run: make build
+      - run: make test
+      - run: make guardrails
+
+  gallery:
+    name: Gallery checks (${{ matrix.engine }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      # An engine that fails does not stop the others: what differs between engines is the point.
+      fail-fast: false
+      matrix:
+        engine: [chromium, firefox, webkit]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup
+        with:
+          browsers: ${{ matrix.engine }}
+      - id: playwright
+        run: make e2e-gallery ENGINES=${{ matrix.engine }} PLAYWRIGHT_FLAGS=--reporter=list,html
+        env:
+          PLAYWRIGHT_HTML_OPEN: never
+      - if: ${{ failure() && steps.playwright.conclusion == 'failure' }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: playwright-report-gallery-${{ matrix.engine }}
+          path: |
+            packages/vue/playwright-report/
+            packages/vue/test-results/
+          retention-days: 14
+
+  nuxt:
+    name: Nuxt fixture
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup
+        with:
+          browsers: chromium
+      - id: playwright
+        run: make e2e-nuxt PLAYWRIGHT_FLAGS=--reporter=list,html
+        env:
+          PLAYWRIGHT_HTML_OPEN: never
+      - if: ${{ failure() && steps.playwright.conclusion == 'failure' }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: playwright-report-nuxt
+          path: |
+            packages/vue/playwright-report/
+            packages/vue/test-results/
+          retention-days: 14
+
+  # The documentation site: every stored run is built into the static files its frame shows, the
+  # site is generated, and its pages are checked in a browser. No key: a run is built from its
+  # stored files, and no agent is started.
+  site:
+    name: Site
+    runs-on: ubuntu-latest
+    # A guess: it has not been timed on a runner. Building the stored runs took four minutes on a
+    # developer's machine.
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup
+        with:
+          browsers: chromium
+      - id: playwright
+        run: make e2e-site PLAYWRIGHT_FLAGS=--reporter=list,html
+        env:
+          PLAYWRIGHT_HTML_OPEN: never
+      - if: ${{ failure() && steps.playwright.conclusion == 'failure' }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: playwright-report-site
+          path: |
+            apps/site/playwright-report/
+            apps/site/test-results/
+          retention-days: 14
+
+  # The tests of the eval harness, without a key: no agent is started and no API is called.
+  evals:
+    name: Eval harness
+    runs-on: ubuntu-latest
+    # A guess. The suite has not been timed on a runner: on a developer's machine it took 11
+    # minutes when the machine was quiet and 73 when it was busy. Set it from the first runs.
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup
+        with:
+          browsers: chromium
+      - run: make evals-test
+
+  # Every round stored under `evals/runs`, scored again from its stored files, without a key: the
+  # job fails when that gives other scores than the ones committed with the round. With no round
+  # stored, it says so and passes. A job of its own, so that scoring a round again does not share
+  # a time limit with the suite, and a failure here says that stored scores are wrong and nothing
+  # else.
+  evals-check:
+    name: Eval rounds, scored again
+    runs-on: ubuntu-latest
+    # A guess: it has not been timed on a runner. Scoring one run again is an install, a type
+    # check, a build and a browser session, and the stored rounds hold 42 runs that are scored,
+    # which took about fifteen minutes on a developer's machine. If one job cannot hold a round, `make evals-check SHARD=<i>/<n>` scores
+    # one part of every round, and this job becomes a matrix of the parts.
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup
+        with:
+          browsers: chromium
+      - run: make evals-check

@@ -1,0 +1,39 @@
+{
+  "tarballs": {
+    "tokens": "varde-tokens-0.0.0.tgz",
+    "vue": "varde-vue-0.0.0.tgz",
+    "agent": "varde-agent-0.0.0.tgz"
+  },
+  "versions": {
+    "@varde/tokens": "0.0.0",
+    "@varde/vue": "0.0.0",
+    "@varde/agent": "0.0.0"
+  },
+  "hash": "d18ca158c8ce31fe024503386415960f9af3aa926045c45fb76f5781f6851a6f",
+  "files": {
+    "locks/tokens+vue+agent.yaml": "899dda1b5bc894d09dcaf02122d818b10a06e34dc16d061001ca3efb9a7df4d2",
+    "locks/tokens+vue.yaml": "d8f7c290041486e2376947ac1b659009e733478d1f09e8d4556338b9c64d3c65",
+    "starter/README.md": "6c8372566d5886821a8c1211143009c35a247612aba2657504751ca504ecc45f",
+    "starter/app.vue": "ce2f48080da52a10604c4ee896fdb50df5df846b47bd7c0a0f0b00daa532e185",
+    "starter/composables/useScenario.ts": "009d27110fe42e0897be898c5d6657d0b91b69211f66d2fa36faae1179f624f2",
+    "starter/eslint.config.js": "e2bf6c77940f8d0465751b7e087f78e73a2e06b9bd720f3c2ca51aa40fb9b92c",
+    "starter/nuxt.config.ts": "dc63e56a12f78c499a7ab09a1b1d6eb1d71304058ec5623c41217db686d6927f",
+    "starter/package.json": "f2dc18bac901b6fdd742af61fc47b3361743515755d4c574d090324bca9a35f6",
+    "starter/pages/index.vue": "78dd79a55820776f7b278382e078bf41e65634c733b5babcfcb1c44cf3ad9aa0",
+    "starter/tsconfig.json": "37540185d896308cad5ae80acabe210775242ec0eecc1c47c8ebd52303062466",
+    "tasks/abonnement-oversikt/data.ts": "0a0d035da5c988f9811faf642b5ca2416296158b8f52aec2604b9744e5287f1f",
+    "tasks/betalingsinfo/data.ts": "3dd1032a39f46f54c92d070640d53d82311f94d8610356ab8b4b9b77f6a39164",
+    "tasks/bytt-abonnement/data.ts": "7400ba035d3589d931a8cd09405b3f01fb77f3613d6a365ce3938af4c032ad50",
+    "tasks/dataforbruk/data.ts": "9dd94ae3fa54348be90da01c3828fb7a4c5046c6b2e4eb4908670a38c9167e57",
+    "tasks/driftsmelding/data.ts": "67dad74ace1ed43c3715e178dc9c467c5a2a17b797fda53b53287fcc59df6810",
+    "tasks/faktura-liste/data.ts": "045ff436697448ff66135a7e6de3bdc24804318b1d0a8d32469d272eefd66c34",
+    "tasks/familie/data.ts": "81b3de8ecd0e2ee5e254b3a548fe31e7e93be3192b98f85a37fb067858cddbbc",
+    "tasks/si-opp/data.ts": "9932122aeb70e9c2082eb00676ba03f4fac1b2300b4fb499eeb220a56140c385",
+    "tasks/sim-bestilling/data.ts": "44caed88869809357d22488036cdc0acc5e3dd95f7cd5129a21251bfb8b6c4fa",
+    "tasks/smoke/data.ts": "40a8ed820aca80e6ea1d2b18e71aa1e7a99d42090cf4a8e938e18d3203d8256f",
+    "tasks/tjenester/data.ts": "0d4fdf2403e24e0c50321f064622d1c4e3573eb1f243e0d7d2c7eed98edc2ed3",
+    "varde-agent-0.0.0.tgz": "428512d1426ba8581c6f4f7ccaad3ae427089b993f4e0bc7905c51097c0e3c15",
+    "varde-tokens-0.0.0.tgz": "228e93b9433b9f4d0fc3890383553dfa6473a4d28a1fe75aaa306d6a7adf0a55",
+    "varde-vue-0.0.0.tgz": "72612bc1ea09d68993ddffda259cdfcb3aef9e5fcf6f41794871e2def6bc0580"
+  }
+}

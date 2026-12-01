@@ -1,0 +1,160 @@
+{
+  "color": {
+    "$type": "color",
+    "text": {
+      "default": {
+        "$value": "{grey.50}",
+        "$description": "Body text and headings on any neutral or subtle surface."
+      },
+      "subtle": {
+        "$value": "{grey.300}",
+        "$description": "Secondary text such as descriptions, hints and metadata."
+      },
+      "action": {
+        "$value": "{green.300}",
+        "$description": "Text of links and of buttons that have no filled background."
+      },
+      "on-action": {
+        "$value": "{grey.950}",
+        "$description": "Text and icons on the action surface, such as a primary button label."
+      },
+      "on-danger": {
+        "$value": "{grey.950}",
+        "$description": "Text and icons on the danger surface, such as a destructive button label."
+      },
+      "danger": {
+        "$value": "{red.300}",
+        "$description": "Error messages and text that warns of a destructive outcome."
+      },
+      "success": {
+        "$value": "{leaf.300}",
+        "$description": "Text that confirms something went well."
+      },
+      "warning": {
+        "$value": "{amber.300}",
+        "$description": "Text that asks for attention before something goes wrong."
+      }
+    },
+    "surface": {
+      "default": {
+        "$value": "{grey.950}",
+        "$description": "The page background."
+      },
+      "raised": {
+        "$value": "{grey.900}",
+        "$description": "Background of content that sits above the page, such as cards, dialogs and inputs."
+      },
+      "subtle": {
+        "$value": "{grey.800}",
+        "$description": "Background that sets a region quietly apart, such as a hovered row or a secondary panel."
+      },
+      "action": {
+        "$value": "{green.400}",
+        "$description": "Background of the primary action, such as a primary button or a switch that is on."
+      },
+      "action-hover": {
+        "$value": "{green.300}",
+        "$description": "Background of the primary action while the pointer is over it."
+      },
+      "action-active": {
+        "$value": "{green.200}",
+        "$description": "Background of the primary action while it is being pressed."
+      },
+      "danger": {
+        "$value": "{red.400}",
+        "$description": "Background of a destructive action, such as a button that cancels a subscription."
+      },
+      "danger-hover": {
+        "$value": "{red.300}",
+        "$description": "Background of a destructive action while the pointer is over it."
+      },
+      "info-subtle": {
+        "$value": "{grey.750}",
+        "$description": "Background of a neutral, informational message."
+      },
+      "success-subtle": {
+        "$value": "{leaf.900}",
+        "$description": "Background of a message that confirms something went well."
+      },
+      "warning-subtle": {
+        "$value": "{amber.900}",
+        "$description": "Background of a message that asks for attention."
+      },
+      "danger-subtle": {
+        "$value": "{red.900}",
+        "$description": "Background of a message that reports an error or a destructive outcome."
+      }
+    },
+    "border": {
+      "default": {
+        "$value": "{grey.700}",
+        "$description": "Decorative dividers and outlines of cards, where the border carries no meaning by itself."
+      },
+      "strong": {
+        "$value": "{grey.400}",
+        "$description": "Outline of form controls, where the border is what makes the control visible."
+      },
+      "action": {
+        "$value": "{green.400}",
+        "$description": "Outline of a secondary action and of a selected control."
+      },
+      "danger": {
+        "$value": "{red.400}",
+        "$description": "Outline of a control with an error and of a danger message."
+      },
+      "info": {
+        "$value": "{grey.400}",
+        "$description": "Outline of a neutral, informational message."
+      },
+      "success": {
+        "$value": "{leaf.400}",
+        "$description": "Outline of a message that confirms something went well."
+      },
+      "warning": {
+        "$value": "{amber.400}",
+        "$description": "Outline of a message that asks for attention."
+      },
+      "focus": {
+        "$value": "{grey.0}",
+        "$description": "The focus ring drawn around whatever has keyboard focus."
+      }
+    },
+    "fill": {
+      "track": {
+        "$value": "{grey.700}",
+        "$description": "The empty part of a meter or a switch, behind its fill."
+      },
+      "neutral": {
+        "$value": "{green.300}",
+        "$description": "The filled part of a meter whose value is within its normal range."
+      },
+      "warning": {
+        "$value": "{amber.300}",
+        "$description": "The filled part of a meter whose value has passed the warning threshold."
+      },
+      "danger": {
+        "$value": "{red.300}",
+        "$description": "The filled part of a meter whose value has passed the critical threshold."
+      }
+    },
+    "overlay": {
+      "backdrop": {
+        "$value": "{ink.80}",
+        "$description": "The dimmed layer between a modal dialog and the page behind it."
+      }
+    }
+  },
+  "shadow": {
+    "$type": "shadow",
+    "raised": {
+      "$value": {
+        "color": "{ink.60}",
+        "offsetX": "0",
+        "offsetY": "{dimension.4}",
+        "blur": "{dimension.12}",
+        "spread": "0"
+      },
+      "$description": "Shadow under content that floats above the page, such as a dialog."
+    }
+  }
+}

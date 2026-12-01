@@ -1,0 +1,59 @@
+{
+  "tokens": {
+    "name": "@varde/tokens",
+    "version": "0.0.0",
+    "dependencies": {},
+    "optionalDependencies": {},
+    "peerDependencies": {},
+    "peerDependenciesMeta": {},
+    "engines": {},
+    "bin": {}
+  },
+  "vue": {
+    "name": "@varde/vue",
+    "version": "0.0.0",
+    "dependencies": {},
+    "optionalDependencies": {},
+    "peerDependencies": {
+      "@nuxt/kit": "^4.0.0",
+      "@nuxt/schema": "^4.0.0",
+      "@varde/tokens": "^0.0.0",
+      "vue": "^3.5.0"
+    },
+    "peerDependenciesMeta": {
+      "@nuxt/kit": {
+        "optional": true
+      },
+      "@nuxt/schema": {
+        "optional": true
+      }
+    },
+    "engines": {},
+    "bin": {}
+  },
+  "agent": {
+    "name": "@varde/agent",
+    "version": "0.0.0",
+    "dependencies": {
+      "@modelcontextprotocol/sdk": "^1.32.2",
+      "@typescript-eslint/parser": "^8.74.0",
+      "eslint": "^10.16.0",
+      "postcss": "^8.5.34",
+      "postcss-scss": "^4.0.9",
+      "postcss-value-parser": "^4.2.0",
+      "vue-eslint-parser": "^10.4.2",
+      "zod": "^4.6.7"
+    },
+    "optionalDependencies": {},
+    "peerDependencies": {
+      "@varde/tokens": "^0.0.0",
+      "@varde/vue": "^0.0.0",
+      "typescript": ">=5"
+    },
+    "peerDependenciesMeta": {},
+    "engines": {},
+    "bin": {
+      "varde": "./dist/cli.js"
+    }
+  }
+}

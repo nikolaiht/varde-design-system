@@ -1,0 +1,170 @@
+{
+  "round": "pilot-2",
+  "date": "2026-12-01",
+  "model": "claude-opus-5-5",
+  "effort": "medium",
+  "limits": {
+    "maxTurns": 100,
+    "maxMinutes": 30,
+    "maxCostUsd": 10
+  },
+  "sdkVersion": "0.3.332",
+  "claudeCodeVersion": "2.1.332",
+  "commit": "a691b1b6511fcd0fb3b11090d6fb488c06e82f45",
+  "snapshotHash": "d18ca158c8ce31fe024503386415960f9af3aa926045c45fb76f5781f6851a6f",
+  "agentFacingHash": "7882d623b9f0a09ba7fd44bc18677eae0ff122f69d492bbb8c4f89e495e6c4c2",
+  "arms": {
+    "baseline": {
+      "workspaceHash": "b55cd55a09acd8802a3d1f80d1d3baca0b9a183bcc0b9e22f52de14aee2e3960"
+    },
+    "agent-layer": {
+      "workspaceHash": "37496ca0c9c01cda292bf2dd77e5f5bd7e44167919b5190b4b7e83c950610cfa"
+    }
+  },
+  "tasks": [
+    "smoke"
+  ],
+  "runsPerCell": 1,
+  "maxRoundUsd": 4,
+  "preflight": {
+    "ok": true,
+    "problems": [],
+    "claudeCodeVersion": "2.1.332",
+    "arms": {
+      "baseline": {
+        "skills": [
+          "deep-research",
+          "design",
+          "design-sync",
+          "dataviz",
+          "update-config",
+          "verify",
+          "debug",
+          "code-review",
+          "simplify",
+          "batch",
+          "fewer-permission-prompts",
+          "doctor",
+          "loop",
+          "claude-api",
+          "workflow-authoring",
+          "run",
+          "run-skill-generator",
+          "plugin-authoring"
+        ],
+        "mcpServers": [],
+        "tools": [
+          "AskUserQuestion",
+          "Bash",
+          "CronCreate",
+          "CronDelete",
+          "CronList",
+          "DesignSync",
+          "Edit",
+          "EnterPlanMode",
+          "EnterWorktree",
+          "ExitPlanMode",
+          "ExitWorktree",
+          "ListAgents",
+          "Monitor",
+          "PushNotification",
+          "Read",
+          "ReportFindings",
+          "ScheduleWakeup",
+          "SendMessage",
+          "Skill",
+          "TaskStop",
+          "ToolSearch",
+          "Workflow",
+          "Write"
+        ],
+        "instructionsLoaded": false,
+        "models": [
+          "claude-opus-5-5"
+        ],
+        "costUsd": 0.114458,
+        "workspaceHash": "b55cd55a09acd8802a3d1f80d1d3baca0b9a183bcc0b9e22f52de14aee2e3960"
+      },
+      "agent-layer": {
+        "skills": [
+          "build-varde-screen",
+          "deep-research",
+          "design",
+          "design-sync",
+          "dataviz",
+          "update-config",
+          "verify",
+          "debug",
+          "code-review",
+          "simplify",
+          "batch",
+          "fewer-permission-prompts",
+          "doctor",
+          "loop",
+          "claude-api",
+          "workflow-authoring",
+          "run",
+          "run-skill-generator",
+          "plugin-authoring"
+        ],
+        "mcpServers": [
+          {
+            "name": "varde",
+            "status": "connected"
+          }
+        ],
+        "tools": [
+          "AskUserQuestion",
+          "Bash",
+          "CronCreate",
+          "CronDelete",
+          "CronList",
+          "DesignSync",
+          "Edit",
+          "EnterPlanMode",
+          "EnterWorktree",
+          "ExitPlanMode",
+          "ExitWorktree",
+          "ListAgents",
+          "Monitor",
+          "PushNotification",
+          "Read",
+          "ReportFindings",
+          "ScheduleWakeup",
+          "SendMessage",
+          "Skill",
+          "TaskStop",
+          "ToolSearch",
+          "Workflow",
+          "Write",
+          "mcp__varde__check_code",
+          "mcp__varde__get_component",
+          "mcp__varde__list_components",
+          "mcp__varde__search_tokens"
+        ],
+        "instructionsLoaded": true,
+        "models": [
+          "claude-opus-5-5"
+        ],
+        "costUsd": 0.12364800000000001,
+        "workspaceHash": "37496ca0c9c01cda292bf2dd77e5f5bd7e44167919b5190b4b7e83c950610cfa"
+      }
+    }
+  },
+  "resumed": [],
+  "cost": {
+    "preflightUsd": [
+      0.114458,
+      0.12364800000000001
+    ],
+    "attemptsUsd": {
+      "smoke/agent-layer/1": [
+        0.32420210000000005
+      ],
+      "smoke/baseline/1": [
+        0.30206890000000003
+      ]
+    },
+    "totalUsd": 0.864377
+  }
+}

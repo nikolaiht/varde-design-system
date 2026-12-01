@@ -1,0 +1,172 @@
+{
+  "round": "pilot-1",
+  "date": "2026-12-01",
+  "model": "claude-fable-5-2",
+  "limits": {
+    "maxTurns": 100,
+    "maxMinutes": 30,
+    "maxCostUsd": 10
+  },
+  "sdkVersion": "0.3.332",
+  "claudeCodeVersion": "2.1.332",
+  "commit": "6089da674b8a717156a13a7443a5924ff1b8e11a",
+  "snapshotHash": "d18ca158c8ce31fe024503386415960f9af3aa926045c45fb76f5781f6851a6f",
+  "agentFacingHash": "6b23c7c7051cf33d6dfd017f86b91385be559e34552833bf3bc6020c1964797c",
+  "arms": {
+    "baseline": {
+      "workspaceHash": "b55cd55a09acd8802a3d1f80d1d3baca0b9a183bcc0b9e22f52de14aee2e3960"
+    },
+    "agent-layer": {
+      "workspaceHash": "37496ca0c9c01cda292bf2dd77e5f5bd7e44167919b5190b4b7e83c950610cfa"
+    }
+  },
+  "tasks": [
+    "smoke"
+  ],
+  "runsPerCell": 1,
+  "preflight": {
+    "ok": true,
+    "problems": [],
+    "claudeCodeVersion": "2.1.332",
+    "arms": {
+      "baseline": {
+        "skills": [
+          "deep-research",
+          "design",
+          "design-sync",
+          "dataviz",
+          "update-config",
+          "verify",
+          "debug",
+          "code-review",
+          "simplify",
+          "batch",
+          "fewer-permission-prompts",
+          "doctor",
+          "loop",
+          "claude-api",
+          "workflow-authoring",
+          "run",
+          "run-skill-generator",
+          "plugin-authoring"
+        ],
+        "mcpServers": [],
+        "tools": [
+          "AskUserQuestion",
+          "Bash",
+          "CronCreate",
+          "CronDelete",
+          "CronList",
+          "DesignSync",
+          "Edit",
+          "EnterPlanMode",
+          "EnterWorktree",
+          "ExitPlanMode",
+          "ExitWorktree",
+          "ListAgents",
+          "Monitor",
+          "PushNotification",
+          "Read",
+          "ReportFindings",
+          "ScheduleWakeup",
+          "SendMessage",
+          "Skill",
+          "TaskStop",
+          "ToolSearch",
+          "Workflow",
+          "Write"
+        ],
+        "instructionsLoaded": false,
+        "models": [
+          "claude-fable-5-2"
+        ],
+        "costUsd": 0.09948540000000002,
+        "workspaceHash": "b55cd55a09acd8802a3d1f80d1d3baca0b9a183bcc0b9e22f52de14aee2e3960"
+      },
+      "agent-layer": {
+        "skills": [
+          "build-varde-screen",
+          "deep-research",
+          "design",
+          "design-sync",
+          "dataviz",
+          "update-config",
+          "verify",
+          "debug",
+          "code-review",
+          "simplify",
+          "batch",
+          "fewer-permission-prompts",
+          "doctor",
+          "loop",
+          "claude-api",
+          "workflow-authoring",
+          "run",
+          "run-skill-generator",
+          "plugin-authoring"
+        ],
+        "mcpServers": [
+          {
+            "name": "varde",
+            "status": "connected"
+          }
+        ],
+        "tools": [
+          "AskUserQuestion",
+          "Bash",
+          "CronCreate",
+          "CronDelete",
+          "CronList",
+          "DesignSync",
+          "Edit",
+          "EnterPlanMode",
+          "EnterWorktree",
+          "ExitPlanMode",
+          "ExitWorktree",
+          "ListAgents",
+          "Monitor",
+          "PushNotification",
+          "Read",
+          "ReportFindings",
+          "ScheduleWakeup",
+          "SendMessage",
+          "Skill",
+          "TaskStop",
+          "ToolSearch",
+          "Workflow",
+          "Write",
+          "mcp__varde__check_code",
+          "mcp__varde__get_component",
+          "mcp__varde__list_components",
+          "mcp__varde__search_tokens"
+        ],
+        "instructionsLoaded": true,
+        "models": [
+          "claude-fable-5-2"
+        ],
+        "costUsd": 0.1115994,
+        "workspaceHash": "37496ca0c9c01cda292bf2dd77e5f5bd7e44167919b5190b4b7e83c950610cfa"
+      }
+    }
+  },
+  "resumed": [],
+  "cost": {
+    "preflightUsd": [
+      0.09948540000000002,
+      0.1115994
+    ],
+    "attemptsUsd": {
+      "smoke/agent-layer/1": [
+        0.5187077
+      ],
+      "smoke/baseline/1": [
+        0.6633547000000002
+      ]
+    },
+    "totalUsd": 1.393147
+  },
+  "superseded": {
+    "date": "2026-12-01",
+    "reason": "Every command an arm allows failed in the sandbox, in both arms: a run was given the PATH of whoever started the round, which held a directory reached through a symbolic link in the home directory, and Node gives up its search of the PATH there with EPERM. The PATH of a run is now put together by the harness. See evals/CHANGELOG.md, 2026-12-01."
+  }
+}

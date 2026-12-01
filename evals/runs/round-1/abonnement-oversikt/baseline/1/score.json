@@ -1,0 +1,77 @@
+{
+  "task": "abonnement-oversikt",
+  "checks": {
+    "typecheck": {
+      "status": "pass",
+      "findings": []
+    },
+    "build": {
+      "status": "pass",
+      "findings": []
+    },
+    "guardrails": {
+      "status": "pass",
+      "findings": []
+    },
+    "a11y": {
+      "status": "pass",
+      "findings": []
+    },
+    "acceptance": {
+      "status": "pass",
+      "findings": []
+    }
+  },
+  "passedAll": true,
+  "acceptance": [
+    {
+      "id": "heading",
+      "status": "pass"
+    },
+    {
+      "id": "subscription-headings",
+      "status": "pass"
+    },
+    {
+      "id": "number",
+      "status": "pass"
+    },
+    {
+      "id": "usage-text",
+      "status": "pass"
+    },
+    {
+      "id": "usage-measure",
+      "status": "pass"
+    },
+    {
+      "id": "price",
+      "status": "pass"
+    },
+    {
+      "id": "status",
+      "status": "pass"
+    },
+    {
+      "id": "details-links",
+      "status": "pass"
+    },
+    {
+      "id": "empty-message",
+      "status": "pass"
+    },
+    {
+      "id": "empty-order-link",
+      "status": "pass"
+    }
+  ],
+  "report": {
+    "vardeComponents": 13,
+    "rawElements": 0,
+    "guardrailFindingsByRule": {},
+    "consoleProblems": {
+      "count": 0,
+      "messages": []
+    }
+  }
+}

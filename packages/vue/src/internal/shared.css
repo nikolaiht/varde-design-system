@@ -1,0 +1,28 @@
+/*
+ * Styles the Varde components share. They are global, not scoped, so a component uses them by
+ * class name. Load this file after tokens.css.
+ */
+
+/*
+ * Text for assistive technology only: read out and part of the accessible name of whatever
+ * holds it, but not drawn and not taking up room. The box is one pixel square, clipped away.
+ */
+.vd-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/*
+ * The focus ring of a component's own interactive element. The positive offset draws the ring
+ * outside the element, on the surface around it. The focus colour is tested for contrast
+ * against the three neutral surfaces only, and does not reach it against the filled action
+ * surface, so a ring is never drawn inside a filled region.
+ */
+.vd-focusable:focus-visible {
+  outline: var(--vd-focus-ring-width) solid var(--vd-color-border-focus);
+  outline-offset: var(--vd-focus-ring-offset);
+}

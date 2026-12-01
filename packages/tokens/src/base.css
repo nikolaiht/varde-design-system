@@ -1,0 +1,131 @@
+/*
+ * Varde base styles: what plain structural HTML needs to look right without hand-written values.
+ * Load this file after tokens.css. Every colour, size and space in it is a token.
+ */
+
+/*
+ * The typeface is Atkinson Hyperlegible Next, a variable font with the weights 200 to 800, upright
+ * and italic. The build copies its files into fonts/ from the package
+ * @fontsource-variable/atkinson-hyperlegible-next. The four rules below are that package's own,
+ * with only the path changed. The typeface is licensed under the SIL Open Font License,
+ * Version 1.1: see fonts/LICENSE.
+ */
+@font-face {
+  font-family: 'Atkinson Hyperlegible Next Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 800;
+  src: url('./fonts/atkinson-hyperlegible-next-latin-ext-wght-normal.woff2') format('woff2-variations');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Atkinson Hyperlegible Next Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 800;
+  src: url('./fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2') format('woff2-variations');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: 'Atkinson Hyperlegible Next Variable';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 200 800;
+  src: url('./fonts/atkinson-hyperlegible-next-latin-ext-wght-italic.woff2') format('woff2-variations');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Atkinson Hyperlegible Next Variable';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 200 800;
+  src: url('./fonts/atkinson-hyperlegible-next-latin-wght-italic.woff2') format('woff2-variations');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+/*
+ * The colour scheme of each theme, under the same three conditions as the token blocks in
+ * tokens.css. Scrollbars, native controls and the page canvas follow it, not the tokens.
+ */
+:root {
+  color-scheme: light dark;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  background-color: var(--vd-color-surface-default);
+  color: var(--vd-color-text-default);
+  font-family: var(--vd-font-family-base);
+  font-size: var(--vd-font-size-m);
+  font-weight: var(--vd-font-weight-regular);
+  line-height: var(--vd-line-height-base);
+}
+
+/* The focus ring of anything that takes keyboard focus and does not draw its own. */
+:focus-visible {
+  outline: var(--vd-focus-ring-width) solid var(--vd-color-border-focus);
+  outline-offset: var(--vd-focus-ring-offset);
+}
+
+/* A link is told from the text around it by its underline, not by its colour alone. */
+a {
+  color: var(--vd-color-text-action);
+  text-decoration-line: underline;
+  text-decoration-thickness: var(--vd-border-width-default);
+  text-underline-offset: var(--vd-space-2xs);
+}
+
+a:hover {
+  text-decoration-thickness: var(--vd-border-width-strong);
+}
+
+a:focus-visible {
+  border-radius: var(--vd-radius-s);
+}
+
+ul,
+ol {
+  margin-block: var(--vd-space-m);
+  padding-inline-start: var(--vd-space-l);
+}
+
+li + li {
+  margin-block-start: var(--vd-space-xs);
+}
+
+li > ul,
+li > ol {
+  margin-block: var(--vd-space-xs) 0;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: var(--vd-space-s) var(--vd-space-m);
+  border-block-end: var(--vd-border-width-default) solid var(--vd-color-border-default);
+  text-align: start;
+  vertical-align: top;
+}
+
+th {
+  font-weight: var(--vd-font-weight-bold);
+}
+
+/* The line under the header row is the stronger one, so the header reads as a header. */
+thead th {
+  border-block-end-color: var(--vd-color-border-strong);
+}

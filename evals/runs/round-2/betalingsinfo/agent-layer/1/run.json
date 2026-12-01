@@ -1,0 +1,29 @@
+{
+  "round": "round-2",
+  "task": "betalingsinfo",
+  "arm": "agent-layer",
+  "n": 1,
+  "outcome": "completed",
+  "attempts": 1,
+  "modelRequested": "claude-opus-5-5",
+  "effort": "medium",
+  "modelsReported": [
+    "claude-opus-5-5"
+  ],
+  "modelsThatWorked": [
+    "claude-opus-5-5"
+  ],
+  "sdkVersion": "0.3.332",
+  "claudeCodeVersion": "2.1.332",
+  "date": "2026-12-01",
+  "turns": 22,
+  "durationMs": 51204,
+  "costUsd": 0.368617,
+  "apiRetries": 0,
+  "rateLimitWaits": 0,
+  "mcpCalls": 9,
+  "skillCalls": 1,
+  "deniedToolCalls": 1,
+  "reachesOutside": [],
+  "workspaceHash": "1e1733750e189418b0d3ba704fdeeeada25fffd6f0b99520b1ddfa8e48b17b49"
+}

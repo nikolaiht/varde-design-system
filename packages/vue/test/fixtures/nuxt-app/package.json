@@ -1,0 +1,19 @@
+{
+  "name": "@varde/fixture-nuxt-app",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "nuxt typecheck"
+  },
+  "dependencies": {
+    "@varde/tokens": "workspace:*",
+    "@varde/vue": "workspace:*",
+    "nuxt": "^4.7.0",
+    "vue": "^3.5.46"
+  },
+  "devDependencies": {
+    "typescript": "~6.0.3",
+    "vue-tsc": "^3.3.14"
+  }
+}

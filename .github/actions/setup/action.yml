@@ -1,0 +1,39 @@
+name: Set up
+description: Node, pnpm, the workspace's dependencies, and the Playwright browsers a job needs.
+
+inputs:
+  browsers:
+    description: The Playwright browsers to install, separated by spaces.
+    required: true
+
+runs:
+  using: composite
+  steps:
+    # The pnpm version is the one in `packageManager` in package.json.
+    - uses: pnpm/action-setup@v6
+
+    # Node from `.nvmrc`, and the pnpm store kept between runs.
+    - uses: actions/setup-node@v7
+      with:
+        node-version-file: .nvmrc
+        cache: pnpm
+
+    - name: Install dependencies
+      shell: bash
+      run: make install
+
+    # Where Playwright keeps its browsers on Linux. The lockfile holds the Playwright version, and
+    # with it the browser builds.
+    - name: Keep the Playwright browsers between runs
+      uses: actions/cache@v6
+      with:
+        path: ~/.cache/ms-playwright
+        key: playwright-${{ runner.os }}-${{ runner.arch }}-${{ inputs.browsers }}-${{ hashFiles('pnpm-lock.yaml') }}
+
+    # Always run: the system packages the browsers need are not in the cache, and a browser that
+    # is already there is not downloaded again.
+    - name: Install the Playwright browsers and their system packages
+      shell: bash
+      env:
+        BROWSERS_TO_INSTALL: ${{ inputs.browsers }}
+      run: make browsers BROWSERS="$BROWSERS_TO_INSTALL" BROWSER_INSTALL_FLAGS=--with-deps

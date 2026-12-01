@@ -1,0 +1,327 @@
+{
+  "color": {
+    "$type": "color",
+    "text": {
+      "default": {
+        "$value": "{grey.900}",
+        "$description": "Body text and headings on any neutral or subtle surface."
+      },
+      "subtle": {
+        "$value": "{grey.600}",
+        "$description": "Secondary text such as descriptions, hints and metadata."
+      },
+      "action": {
+        "$value": "{green.700}",
+        "$description": "Text of links and of buttons that have no filled background."
+      },
+      "on-action": {
+        "$value": "{grey.0}",
+        "$description": "Text and icons on the action surface, such as a primary button label."
+      },
+      "on-danger": {
+        "$value": "{grey.0}",
+        "$description": "Text and icons on the danger surface, such as a destructive button label."
+      },
+      "danger": {
+        "$value": "{red.700}",
+        "$description": "Error messages and text that warns of a destructive outcome."
+      },
+      "success": {
+        "$value": "{leaf.600}",
+        "$description": "Text that confirms something went well."
+      },
+      "warning": {
+        "$value": "{amber.800}",
+        "$description": "Text that asks for attention before something goes wrong."
+      }
+    },
+    "surface": {
+      "default": {
+        "$value": "{grey.50}",
+        "$description": "The page background."
+      },
+      "raised": {
+        "$value": "{grey.0}",
+        "$description": "Background of content that sits above the page, such as cards, dialogs and inputs."
+      },
+      "subtle": {
+        "$value": "{grey.100}",
+        "$description": "Background that sets a region quietly apart, such as a hovered row or a secondary panel."
+      },
+      "action": {
+        "$value": "{green.700}",
+        "$description": "Background of the primary action, such as a primary button or a switch that is on."
+      },
+      "action-hover": {
+        "$value": "{green.800}",
+        "$description": "Background of the primary action while the pointer is over it."
+      },
+      "action-active": {
+        "$value": "{green.900}",
+        "$description": "Background of the primary action while it is being pressed."
+      },
+      "danger": {
+        "$value": "{red.600}",
+        "$description": "Background of a destructive action, such as a button that cancels a subscription."
+      },
+      "danger-hover": {
+        "$value": "{red.700}",
+        "$description": "Background of a destructive action while the pointer is over it."
+      },
+      "info-subtle": {
+        "$value": "{grey.200}",
+        "$description": "Background of a neutral, informational message."
+      },
+      "success-subtle": {
+        "$value": "{leaf.50}",
+        "$description": "Background of a message that confirms something went well."
+      },
+      "warning-subtle": {
+        "$value": "{amber.50}",
+        "$description": "Background of a message that asks for attention."
+      },
+      "danger-subtle": {
+        "$value": "{red.50}",
+        "$description": "Background of a message that reports an error or a destructive outcome."
+      }
+    },
+    "border": {
+      "default": {
+        "$value": "{grey.300}",
+        "$description": "Decorative dividers and outlines of cards, where the border carries no meaning by itself."
+      },
+      "strong": {
+        "$value": "{grey.500}",
+        "$description": "Outline of form controls, where the border is what makes the control visible."
+      },
+      "action": {
+        "$value": "{green.700}",
+        "$description": "Outline of a secondary action and of a selected control."
+      },
+      "danger": {
+        "$value": "{red.600}",
+        "$description": "Outline of a control with an error and of a danger message."
+      },
+      "info": {
+        "$value": "{grey.600}",
+        "$description": "Outline of a neutral, informational message."
+      },
+      "success": {
+        "$value": "{leaf.600}",
+        "$description": "Outline of a message that confirms something went well."
+      },
+      "warning": {
+        "$value": "{amber.600}",
+        "$description": "Outline of a message that asks for attention."
+      },
+      "focus": {
+        "$value": "{grey.950}",
+        "$description": "The focus ring drawn around whatever has keyboard focus."
+      }
+    },
+    "fill": {
+      "track": {
+        "$value": "{grey.300}",
+        "$description": "The empty part of a meter or a switch, behind its fill."
+      },
+      "neutral": {
+        "$value": "{green.600}",
+        "$description": "The filled part of a meter whose value is within its normal range."
+      },
+      "warning": {
+        "$value": "{amber.700}",
+        "$description": "The filled part of a meter whose value has passed the warning threshold."
+      },
+      "danger": {
+        "$value": "{red.600}",
+        "$description": "The filled part of a meter whose value has passed the critical threshold."
+      }
+    },
+    "overlay": {
+      "backdrop": {
+        "$value": "{ink.60}",
+        "$description": "The dimmed layer between a modal dialog and the page behind it."
+      }
+    }
+  },
+  "space": {
+    "$type": "dimension",
+    "2xs": {
+      "$value": "{dimension.2}",
+      "$description": "Hairline gap, such as between an icon and the edge it hugs."
+    },
+    "xs": {
+      "$value": "{dimension.4}",
+      "$description": "Gap between tightly related items, such as a label and its description."
+    },
+    "s": {
+      "$value": "{dimension.8}",
+      "$description": "Gap inside a control, such as between an icon and its text."
+    },
+    "m": {
+      "$value": "{dimension.16}",
+      "$description": "The default gap between sibling elements and the padding of a control."
+    },
+    "l": {
+      "$value": "{dimension.24}",
+      "$description": "Padding of a card or dialog and the gap between groups of fields."
+    },
+    "xl": {
+      "$value": "{dimension.32}",
+      "$description": "Gap between the sections of a page."
+    },
+    "2xl": {
+      "$value": "{dimension.48}",
+      "$description": "Gap between the major regions of a page."
+    },
+    "3xl": {
+      "$value": "{dimension.64}",
+      "$description": "The largest gap, for the space above and below a whole page."
+    }
+  },
+  "radius": {
+    "$type": "dimension",
+    "s": {
+      "$value": "{dimension.4}",
+      "$description": "Corner rounding of small elements, such as a meter bar or a tag."
+    },
+    "m": {
+      "$value": "{dimension.8}",
+      "$description": "Corner rounding of controls, such as buttons and inputs."
+    },
+    "l": {
+      "$value": "{dimension.16}",
+      "$description": "Corner rounding of containers, such as cards and dialogs."
+    },
+    "full": {
+      "$value": "{pixel.999}",
+      "$description": "Fully rounded ends, such as a switch track or a pill."
+    }
+  },
+  "font": {
+    "family": {
+      "$type": "fontFamily",
+      "base": {
+        "$value": "{family.sans}",
+        "$description": "The typeface for all text in the interface."
+      }
+    },
+    "size": {
+      "$type": "dimension",
+      "s": {
+        "$value": "{dimension.14}",
+        "$description": "Small text, such as descriptions, hints and metadata."
+      },
+      "m": {
+        "$value": "{dimension.16}",
+        "$description": "Body text and the text inside controls."
+      },
+      "l": {
+        "$value": "{dimension.18}",
+        "$description": "Lead paragraphs and the smallest heading."
+      },
+      "xl": {
+        "$value": "{dimension.24}",
+        "$description": "Headings of sections and cards."
+      },
+      "2xl": {
+        "$value": "{dimension.32}",
+        "$description": "Headings of pages."
+      },
+      "3xl": {
+        "$value": "{dimension.40}",
+        "$description": "The single most prominent heading or figure on a page."
+      }
+    },
+    "weight": {
+      "$type": "fontWeight",
+      "regular": {
+        "$value": "{weight.400}",
+        "$description": "Weight of body text."
+      },
+      "medium": {
+        "$value": "{weight.500}",
+        "$description": "Weight of labels and of text inside buttons."
+      },
+      "bold": {
+        "$value": "{weight.700}",
+        "$description": "Weight of headings and of text that must stand out."
+      }
+    }
+  },
+  "line-height": {
+    "$type": "number",
+    "tight": {
+      "$value": "{leading.120}",
+      "$description": "Line height of headings and other large text."
+    },
+    "base": {
+      "$value": "{leading.150}",
+      "$description": "Line height of body text and of text inside controls."
+    }
+  },
+  "size": {
+    "$type": "dimension",
+    "target-min": {
+      "$value": "{dimension.44}",
+      "$description": "The smallest width and height of anything that can be clicked or tapped."
+    },
+    "control": {
+      "$value": "{dimension.24}",
+      "$description": "Width and height of the drawn part of a radio button, a switch thumb or an icon."
+    },
+    "content-max": {
+      "$value": "{dimension.720}",
+      "$description": "The widest a column of text or a form may grow."
+    }
+  },
+  "border-width": {
+    "$type": "dimension",
+    "default": {
+      "$value": "{pixel.1}",
+      "$description": "Thickness of dividers and of the outline of cards and controls."
+    },
+    "strong": {
+      "$value": "{pixel.2}",
+      "$description": "Thickness of an outline that marks a state, such as selected or invalid."
+    }
+  },
+  "focus-ring": {
+    "$type": "dimension",
+    "width": {
+      "$value": "{pixel.3}",
+      "$description": "Thickness of the focus ring."
+    },
+    "offset": {
+      "$value": "{pixel.2}",
+      "$description": "Gap between an element and its focus ring."
+    }
+  },
+  "duration": {
+    "$type": "duration",
+    "fast": {
+      "$value": "{time.120}",
+      "$description": "Length of small state changes, such as hover, press and a switch toggling."
+    }
+  },
+  "easing": {
+    "$type": "cubicBezier",
+    "standard": {
+      "$value": "{curve.standard}",
+      "$description": "The easing curve of every transition in the interface."
+    }
+  },
+  "shadow": {
+    "$type": "shadow",
+    "raised": {
+      "$value": {
+        "color": "{ink.16}",
+        "offsetX": "0",
+        "offsetY": "{dimension.4}",
+        "blur": "{dimension.12}",
+        "spread": "0"
+      },
+      "$description": "Shadow under content that floats above the page, such as a dialog."
+    }
+  }
+}

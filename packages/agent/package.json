@@ -1,0 +1,60 @@
+{
+  "name": "@varde/agent",
+  "version": "0.0.0",
+  "description": "What a coding agent needs to build with Varde: component metadata, guardrails, an MCP server and the `varde` command.",
+  "license": "MIT",
+  "type": "module",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "bin": {
+    "varde": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./eslint": {
+      "types": "./dist/eslint.d.ts",
+      "default": "./dist/eslint.js"
+    },
+    "./mcp": {
+      "types": "./dist/mcp/server.d.ts",
+      "default": "./dist/mcp/server.js"
+    },
+    "./registry.json": "./dist/registry.json",
+    "./registry.schema.json": "./dist/registry.schema.json"
+  },
+  "scripts": {
+    "build": "tsc --project tsconfig.build.json && node scripts/mark-executable.ts && node scripts/build-registry.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit && vue-tsc --noEmit --project test/fixtures/components/tsconfig.json"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@typescript-eslint/parser": "^8.74.0",
+    "eslint": "^10.16.0",
+    "postcss": "^8.5.34",
+    "postcss-scss": "^4.0.9",
+    "postcss-value-parser": "^4.2.0",
+    "vue-eslint-parser": "^10.4.2",
+    "zod": "^4.6.7"
+  },
+  "peerDependencies": {
+    "@varde/tokens": "workspace:^",
+    "@varde/vue": "workspace:^",
+    "typescript": ">=5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "@varde/tokens": "workspace:^",
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.2",
+    "vue": "^3.5.46",
+    "vue-component-meta": "3.3.14",
+    "vue-tsc": "3.3.14",
+    "yaml": "^2.9.1"
+  }
+}

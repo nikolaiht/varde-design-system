@@ -1,0 +1,13 @@
+{
+  // The fixture components and their meta files. The tests extract from them with this file, and
+  // `pnpm run typecheck` checks them with `vue-tsc`, which is what resolves `./VdSample.vue`.
+  "extends": "../../../../../tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2023", "DOM"],
+    "types": [],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "noEmit": true
+  },
+  "include": ["**/*.vue", "**/*.ts"]
+}

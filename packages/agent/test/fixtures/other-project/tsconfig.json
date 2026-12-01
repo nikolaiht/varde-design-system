@@ -1,0 +1,12 @@
+{
+  // A project the fixture components are not part of. A component read with it cannot be read.
+  "extends": "../../../../../tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2023"],
+    "types": [],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "noEmit": true
+  },
+  "include": ["*.ts"]
+}

@@ -1,0 +1,29 @@
+{
+  "round": "round-1",
+  "task": "driftsmelding",
+  "arm": "agent-layer",
+  "n": 1,
+  "outcome": "completed",
+  "attempts": 1,
+  "modelRequested": "claude-opus-5-5",
+  "effort": "medium",
+  "modelsReported": [
+    "claude-opus-5-5"
+  ],
+  "modelsThatWorked": [
+    "claude-opus-5-5"
+  ],
+  "sdkVersion": "0.3.332",
+  "claudeCodeVersion": "2.1.332",
+  "date": "2026-12-01",
+  "turns": 22,
+  "durationMs": 56896,
+  "costUsd": 0.37761530000000004,
+  "apiRetries": 0,
+  "rateLimitWaits": 0,
+  "mcpCalls": 7,
+  "skillCalls": 1,
+  "deniedToolCalls": 1,
+  "reachesOutside": [],
+  "workspaceHash": "51ab72a66e6b849350bf8c2e5f1fc4b5e961bdafeba2c921543701db7fb1a926"
+}

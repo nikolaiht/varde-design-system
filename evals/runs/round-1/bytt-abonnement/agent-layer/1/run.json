@@ -1,0 +1,29 @@
+{
+  "round": "round-1",
+  "task": "bytt-abonnement",
+  "arm": "agent-layer",
+  "n": 1,
+  "outcome": "completed",
+  "attempts": 1,
+  "modelRequested": "claude-opus-5-5",
+  "effort": "medium",
+  "modelsReported": [
+    "claude-opus-5-5"
+  ],
+  "modelsThatWorked": [
+    "claude-opus-5-5"
+  ],
+  "sdkVersion": "0.3.332",
+  "claudeCodeVersion": "2.1.332",
+  "date": "2026-12-01",
+  "turns": 21,
+  "durationMs": 66725,
+  "costUsd": 0.41402609999999995,
+  "apiRetries": 0,
+  "rateLimitWaits": 0,
+  "mcpCalls": 7,
+  "skillCalls": 1,
+  "deniedToolCalls": 1,
+  "reachesOutside": [],
+  "workspaceHash": "4e12681e3cb61167052b90ea4d64fdc7aebbd38af5e42b1d0fda06c94946d84c"
+}

@@ -1,0 +1,13 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "rootDir": "src",
+    "outDir": "dist",
+    "declaration": true
+  },
+  "include": ["src"],
+  // What builds the registry runs from the source, in `scripts/build-registry.ts`, with
+  // development dependencies. The package ships the registry it wrote, not the code that wrote it.
+  "exclude": ["src/registry/extract.ts", "src/registry/build.ts"]
+}

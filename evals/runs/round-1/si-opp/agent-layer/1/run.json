@@ -1,0 +1,29 @@
+{
+  "round": "round-1",
+  "task": "si-opp",
+  "arm": "agent-layer",
+  "n": 1,
+  "outcome": "completed",
+  "attempts": 1,
+  "modelRequested": "claude-opus-5-5",
+  "effort": "medium",
+  "modelsReported": [
+    "claude-opus-5-5"
+  ],
+  "modelsThatWorked": [
+    "claude-opus-5-5"
+  ],
+  "sdkVersion": "0.3.332",
+  "claudeCodeVersion": "2.1.332",
+  "date": "2026-12-01",
+  "turns": 22,
+  "durationMs": 74709,
+  "costUsd": 0.4543548,
+  "apiRetries": 0,
+  "rateLimitWaits": 0,
+  "mcpCalls": 11,
+  "skillCalls": 1,
+  "deniedToolCalls": 1,
+  "reachesOutside": [],
+  "workspaceHash": "4d11db8d5d0b2443739ac387dcde810c91471bde15d76bca7e6bf72f2159e461"
+}

@@ -1,0 +1,29 @@
+{
+  "round": "pilot-2",
+  "task": "smoke",
+  "arm": "agent-layer",
+  "n": 1,
+  "outcome": "completed",
+  "attempts": 1,
+  "modelRequested": "claude-opus-5-5",
+  "effort": "medium",
+  "modelsReported": [
+    "claude-opus-5-5"
+  ],
+  "modelsThatWorked": [
+    "claude-opus-5-5"
+  ],
+  "sdkVersion": "0.3.332",
+  "claudeCodeVersion": "2.1.332",
+  "date": "2026-12-01",
+  "turns": 21,
+  "durationMs": 52240,
+  "costUsd": 0.32420210000000005,
+  "apiRetries": 0,
+  "rateLimitWaits": 0,
+  "mcpCalls": 6,
+  "skillCalls": 1,
+  "deniedToolCalls": 1,
+  "reachesOutside": [],
+  "workspaceHash": "a979ff82d695506a956f0aeb6baea4e8f79b0c2193264422b558974eb983ec12"
+}

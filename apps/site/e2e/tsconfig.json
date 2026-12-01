@@ -1,0 +1,15 @@
+{
+  "extends": "../../../tsconfig.base.json",
+  "compilerOptions": {
+    // The tests run in Node and pass functions to the page, which are written against the DOM.
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "types": ["node"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    // The tests read the stored rounds through the site's reader, which takes its types from the
+    // eval harness, and the harness writes its imports with the extension.
+    "allowImportingTsExtensions": true,
+    "noEmit": true
+  },
+  "include": [".", "../playwright.config.ts"]
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "pnpm install --frozen-lockfile",
+  "buildCommand": "pnpm build && pnpm --filter @varde/evals run evals render --all && pnpm --filter @varde/site run generate",
+  "outputDirectory": "apps/site/.output/public",
+  "headers": [
+    {
+      "source": "/runs/(.*)",
+      "headers": [
+        { "key": "Access-Control-Allow-Origin", "value": "*" },
+        { "key": "Content-Security-Policy", "value": "sandbox allow-scripts" }
+      ]
+    }
+  ]
+}

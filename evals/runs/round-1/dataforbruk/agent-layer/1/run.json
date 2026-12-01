@@ -1,0 +1,29 @@
+{
+  "round": "round-1",
+  "task": "dataforbruk",
+  "arm": "agent-layer",
+  "n": 1,
+  "outcome": "completed",
+  "attempts": 1,
+  "modelRequested": "claude-opus-5-5",
+  "effort": "medium",
+  "modelsReported": [
+    "claude-opus-5-5"
+  ],
+  "modelsThatWorked": [
+    "claude-opus-5-5"
+  ],
+  "sdkVersion": "0.3.332",
+  "claudeCodeVersion": "2.1.332",
+  "date": "2026-12-01",
+  "turns": 23,
+  "durationMs": 66370,
+  "costUsd": 0.46706280000000006,
+  "apiRetries": 0,
+  "rateLimitWaits": 0,
+  "mcpCalls": 9,
+  "skillCalls": 1,
+  "deniedToolCalls": 1,
+  "reachesOutside": [],
+  "workspaceHash": "65afd651c249b48c5f2f7481617747ec08ffd7e3349e5bf8795a069b4c854af2"
+}

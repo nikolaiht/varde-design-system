@@ -1,0 +1,98 @@
+{
+  "task": "tjenester",
+  "checks": {
+    "typecheck": {
+      "status": "pass",
+      "findings": []
+    },
+    "build": {
+      "status": "pass",
+      "findings": []
+    },
+    "guardrails": {
+      "status": "pass",
+      "findings": []
+    },
+    "a11y": {
+      "status": "pass",
+      "findings": []
+    },
+    "acceptance": {
+      "status": "fail",
+      "findings": [
+        {
+          "where": "free-on",
+          "what": "it is on expect(received).toBe(expected) // Object.is equality Expected: true Received: false"
+        },
+        {
+          "where": "free-off",
+          "what": "it is off expect(received).toBe(expected) // Object.is equality Expected: false Received: true"
+        },
+        {
+          "where": "paid-off-at-once",
+          "what": "it is off expect(received).toBe(expected) // Object.is equality Expected: false Received: true"
+        }
+      ]
+    }
+  },
+  "passedAll": false,
+  "acceptance": [
+    {
+      "id": "heading",
+      "status": "pass"
+    },
+    {
+      "id": "services",
+      "status": "pass"
+    },
+    {
+      "id": "prices",
+      "status": "pass"
+    },
+    {
+      "id": "free-on",
+      "status": "fail"
+    },
+    {
+      "id": "free-off",
+      "status": "fail"
+    },
+    {
+      "id": "latest-message-only",
+      "status": "pass"
+    },
+    {
+      "id": "paid-asks",
+      "status": "pass"
+    },
+    {
+      "id": "paid-cancel",
+      "status": "pass"
+    },
+    {
+      "id": "paid-confirm",
+      "status": "pass"
+    },
+    {
+      "id": "paid-off-at-once",
+      "status": "fail"
+    },
+    {
+      "id": "save-error-free",
+      "status": "pass"
+    },
+    {
+      "id": "save-error-paid",
+      "status": "pass"
+    }
+  ],
+  "report": {
+    "vardeComponents": 12,
+    "rawElements": 0,
+    "guardrailFindingsByRule": {},
+    "consoleProblems": {
+      "count": 0,
+      "messages": []
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "varde-design-system",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.30.3",
+  "engines": {
+    "node": ">=22.22.3"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "pnpm build && pnpm --recursive run typecheck",
+    "test": "pnpm build && pnpm --recursive run test",
+    "build": "pnpm --recursive run build",
+    "gallery": "pnpm --filter @varde/tokens run build && pnpm --filter @varde/vue run gallery",
+    "playwright:install": "pnpm --filter @varde/vue exec playwright install"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "eslint-plugin-vue": "^10.12.1",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.74.0",
+    "vue-eslint-parser": "^10.4.2"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "round": "round-2",
+  "task": "faktura-liste",
+  "arm": "baseline",
+  "n": 2,
+  "outcome": "completed",
+  "attempts": 1,
+  "modelRequested": "claude-opus-5-5",
+  "effort": "medium",
+  "modelsReported": [
+    "claude-opus-5-5"
+  ],
+  "modelsThatWorked": [
+    "claude-opus-5-5"
+  ],
+  "sdkVersion": "0.3.332",
+  "claudeCodeVersion": "2.1.332",
+  "date": "2026-12-01",
+  "turns": 26,
+  "durationMs": 107893,
+  "costUsd": 0.5159356,
+  "apiRetries": 0,
+  "rateLimitWaits": 0,
+  "mcpCalls": 0,
+  "skillCalls": 0,
+  "deniedToolCalls": 1,
+  "reachesOutside": [],
+  "workspaceHash": "d52cc4e6815c912b4d26adf4f3e80ba1d1b78a7290a68e989f486e79bf6f4e48"
+}

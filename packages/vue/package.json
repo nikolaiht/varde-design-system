@@ -1,0 +1,67 @@
+{
+  "name": "@varde/vue",
+  "version": "0.0.0",
+  "description": "Varde components for Vue 3: built on native elements and styled only with the semantic tokens of @varde/tokens.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./style.css": "./dist/style.css",
+    "./nuxt": {
+      "types": "./dist/nuxt.d.ts",
+      "default": "./dist/nuxt.js"
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build-package.ts && vue-tsc --project tsconfig.build.json && node scripts/clean-declarations.ts",
+    "test": "vitest run",
+    "gallery": "vite --mode gallery",
+    "test:e2e:gallery": "playwright test",
+    "test:e2e:nuxt": "playwright test --config playwright.nuxt.config.ts",
+    "test:e2e": "node scripts/run-all.ts \"pnpm run test:e2e:gallery\" \"pnpm run test:e2e:nuxt\"",
+    "typecheck": "vue-tsc --noEmit && tsc --noEmit --project tsconfig.node.json && tsc --noEmit --project e2e/tsconfig.json"
+  },
+  "peerDependencies": {
+    "@nuxt/kit": "^4.0.0",
+    "@nuxt/schema": "^4.0.0",
+    "@varde/tokens": "workspace:^",
+    "vue": "^3.5.0"
+  },
+  "peerDependenciesMeta": {
+    "@nuxt/kit": {
+      "optional": true
+    },
+    "@nuxt/schema": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@nuxt/kit": "^4.7.0",
+    "@nuxt/schema": "^4.7.0",
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^22.20.7",
+    "@varde/tokens": "workspace:*",
+    "@vitejs/plugin-vue": "^6.0.11",
+    "@vitest/browser": "^5.1.2",
+    "@vitest/browser-playwright": "^5.1.2",
+    "axe-core": "^4.14.1",
+    "playwright": "^1.65.1",
+    "typescript": "~6.0.3",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2",
+    "vitest-browser-vue": "^3.1.0",
+    "vue": "^3.5.46",
+    "vue-tsc": "^3.3.14"
+  }
+}

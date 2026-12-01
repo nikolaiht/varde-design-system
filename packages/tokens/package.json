@@ -1,0 +1,38 @@
+{
+  "name": "@varde/tokens",
+  "version": "0.0.0",
+  "description": "Varde design tokens and base styles: CSS custom properties, a base stylesheet with its typeface, a token list and types, built from one DTCG source.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": [
+    "*.css"
+  ],
+  "files": [
+    "dist",
+    "src/tokens",
+    "README.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./tokens.css": "./dist/tokens.css",
+    "./tokens.json": "./dist/tokens.json",
+    "./base.css": "./dist/base.css"
+  },
+  "scripts": {
+    "tokens": "node scripts/build.ts",
+    "readme": "pnpm run tokens && node scripts/readme.ts",
+    "test": "pnpm run tokens && vitest run",
+    "typecheck": "pnpm run tokens && tsc --noEmit",
+    "build": "node scripts/build.ts --clean && tsc --project tsconfig.build.json"
+  },
+  "devDependencies": {
+    "@fontsource-variable/atkinson-hyperlegible-next": "5.3.0",
+    "@types/node": "^22.20.7",
+    "style-dictionary": "^5.8.0",
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.2"
+  }
+}

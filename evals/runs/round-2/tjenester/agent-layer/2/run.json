@@ -1,0 +1,29 @@
+{
+  "round": "round-2",
+  "task": "tjenester",
+  "arm": "agent-layer",
+  "n": 2,
+  "outcome": "completed",
+  "attempts": 1,
+  "modelRequested": "claude-opus-5-5",
+  "effort": "medium",
+  "modelsReported": [
+    "claude-opus-5-5"
+  ],
+  "modelsThatWorked": [
+    "claude-opus-5-5"
+  ],
+  "sdkVersion": "0.3.332",
+  "claudeCodeVersion": "2.1.332",
+  "date": "2026-12-01",
+  "turns": 19,
+  "durationMs": 55309,
+  "costUsd": 0.3386388,
+  "apiRetries": 0,
+  "rateLimitWaits": 0,
+  "mcpCalls": 4,
+  "skillCalls": 1,
+  "deniedToolCalls": 1,
+  "reachesOutside": [],
+  "workspaceHash": "f348e40d3a8a40ca9b299e4b6d7f04b97d2048ba1f2d4caaddf37de4f0e53601"
+}

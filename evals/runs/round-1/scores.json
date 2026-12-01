@@ -1,0 +1,3774 @@
+{
+  "round": "round-1",
+  "scoringHash": "d5d830f3506b68965ad95b975e885dc58bb53dd8e7a4737620c63ae5802d862e",
+  "excluded": [],
+  "modelMismatches": [],
+  "reachesOutside": [],
+  "arms": {
+    "baseline": {
+      "all": {
+        "passedAll": {
+          "passed": 17,
+          "total": 20,
+          "share": 0.85,
+          "low": 0.6395767041130426,
+          "high": 0.9476322080405041
+        },
+        "checks": {
+          "typecheck": {
+            "passed": 20,
+            "total": 20,
+            "share": 1,
+            "low": 0.8388698745050667,
+            "high": 1
+          },
+          "build": {
+            "passed": 20,
+            "total": 20,
+            "share": 1,
+            "low": 0.8388698745050667,
+            "high": 1
+          },
+          "guardrails": {
+            "passed": 20,
+            "total": 20,
+            "share": 1,
+            "low": 0.8388698745050667,
+            "high": 1
+          },
+          "a11y": {
+            "passed": 20,
+            "total": 20,
+            "share": 1,
+            "low": 0.8388698745050667,
+            "high": 1
+          },
+          "acceptance": {
+            "passed": 17,
+            "total": 20,
+            "share": 0.85,
+            "low": 0.6395767041130426,
+            "high": 0.9476322080405041
+          }
+        }
+      },
+      "dev": {
+        "passedAll": {
+          "passed": 13,
+          "total": 14,
+          "share": 0.9285714285714286,
+          "low": 0.6853073044604219,
+          "high": 0.9872781138877085
+        },
+        "checks": {
+          "typecheck": {
+            "passed": 14,
+            "total": 14,
+            "share": 1,
+            "low": 0.7846829880728186,
+            "high": 1
+          },
+          "build": {
+            "passed": 14,
+            "total": 14,
+            "share": 1,
+            "low": 0.7846829880728186,
+            "high": 1
+          },
+          "guardrails": {
+            "passed": 14,
+            "total": 14,
+            "share": 1,
+            "low": 0.7846829880728186,
+            "high": 1
+          },
+          "a11y": {
+            "passed": 14,
+            "total": 14,
+            "share": 1,
+            "low": 0.7846829880728186,
+            "high": 1
+          },
+          "acceptance": {
+            "passed": 13,
+            "total": 14,
+            "share": 0.9285714285714286,
+            "low": 0.6853073044604219,
+            "high": 0.9872781138877085
+          }
+        }
+      },
+      "heldOut": {
+        "passedAll": {
+          "passed": 4,
+          "total": 6,
+          "share": 0.6666666666666666,
+          "low": 0.29998832134152864,
+          "high": 0.9032306674407831
+        },
+        "checks": {
+          "typecheck": {
+            "passed": 6,
+            "total": 6,
+            "share": 1,
+            "low": 0.6096569663469354,
+            "high": 0.9999999999999999
+          },
+          "build": {
+            "passed": 6,
+            "total": 6,
+            "share": 1,
+            "low": 0.6096569663469354,
+            "high": 0.9999999999999999
+          },
+          "guardrails": {
+            "passed": 6,
+            "total": 6,
+            "share": 1,
+            "low": 0.6096569663469354,
+            "high": 0.9999999999999999
+          },
+          "a11y": {
+            "passed": 6,
+            "total": 6,
+            "share": 1,
+            "low": 0.6096569663469354,
+            "high": 0.9999999999999999
+          },
+          "acceptance": {
+            "passed": 4,
+            "total": 6,
+            "share": 0.6666666666666666,
+            "low": 0.29998832134152864,
+            "high": 0.9032306674407831
+          }
+        }
+      }
+    },
+    "agent-layer": {
+      "all": {
+        "passedAll": {
+          "passed": 17,
+          "total": 20,
+          "share": 0.85,
+          "low": 0.6395767041130426,
+          "high": 0.9476322080405041
+        },
+        "checks": {
+          "typecheck": {
+            "passed": 20,
+            "total": 20,
+            "share": 1,
+            "low": 0.8388698745050667,
+            "high": 1
+          },
+          "build": {
+            "passed": 20,
+            "total": 20,
+            "share": 1,
+            "low": 0.8388698745050667,
+            "high": 1
+          },
+          "guardrails": {
+            "passed": 20,
+            "total": 20,
+            "share": 1,
+            "low": 0.8388698745050667,
+            "high": 1
+          },
+          "a11y": {
+            "passed": 20,
+            "total": 20,
+            "share": 1,
+            "low": 0.8388698745050667,
+            "high": 1
+          },
+          "acceptance": {
+            "passed": 17,
+            "total": 20,
+            "share": 0.85,
+            "low": 0.6395767041130426,
+            "high": 0.9476322080405041
+          }
+        }
+      },
+      "dev": {
+        "passedAll": {
+          "passed": 14,
+          "total": 14,
+          "share": 1,
+          "low": 0.7846829880728186,
+          "high": 1
+        },
+        "checks": {
+          "typecheck": {
+            "passed": 14,
+            "total": 14,
+            "share": 1,
+            "low": 0.7846829880728186,
+            "high": 1
+          },
+          "build": {
+            "passed": 14,
+            "total": 14,
+            "share": 1,
+            "low": 0.7846829880728186,
+            "high": 1
+          },
+          "guardrails": {
+            "passed": 14,
+            "total": 14,
+            "share": 1,
+            "low": 0.7846829880728186,
+            "high": 1
+          },
+          "a11y": {
+            "passed": 14,
+            "total": 14,
+            "share": 1,
+            "low": 0.7846829880728186,
+            "high": 1
+          },
+          "acceptance": {
+            "passed": 14,
+            "total": 14,
+            "share": 1,
+            "low": 0.7846829880728186,
+            "high": 1
+          }
+        }
+      },
+      "heldOut": {
+        "passedAll": {
+          "passed": 3,
+          "total": 6,
+          "share": 0.5,
+          "low": 0.18761280689940868,
+          "high": 0.8123871931005913
+        },
+        "checks": {
+          "typecheck": {
+            "passed": 6,
+            "total": 6,
+            "share": 1,
+            "low": 0.6096569663469354,
+            "high": 0.9999999999999999
+          },
+          "build": {
+            "passed": 6,
+            "total": 6,
+            "share": 1,
+            "low": 0.6096569663469354,
+            "high": 0.9999999999999999
+          },
+          "guardrails": {
+            "passed": 6,
+            "total": 6,
+            "share": 1,
+            "low": 0.6096569663469354,
+            "high": 0.9999999999999999
+          },
+          "a11y": {
+            "passed": 6,
+            "total": 6,
+            "share": 1,
+            "low": 0.6096569663469354,
+            "high": 0.9999999999999999
+          },
+          "acceptance": {
+            "passed": 3,
+            "total": 6,
+            "share": 0.5,
+            "low": 0.18761280689940868,
+            "high": 0.8123871931005913
+          }
+        }
+      }
+    }
+  },
+  "intervalsOverlap": {
+    "all": true,
+    "dev": true,
+    "heldOut": true
+  },
+  "runsWithConsoleProblems": {
+    "baseline": 0,
+    "agent-layer": 0
+  },
+  "runs": [
+    {
+      "task": "abonnement-oversikt",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "pass",
+          "findings": []
+        }
+      },
+      "passedAll": true,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "subscription-headings",
+          "status": "pass"
+        },
+        {
+          "id": "number",
+          "status": "pass"
+        },
+        {
+          "id": "usage-text",
+          "status": "pass"
+        },
+        {
+          "id": "usage-measure",
+          "status": "pass"
+        },
+        {
+          "id": "price",
+          "status": "pass"
+        },
+        {
+          "id": "status",
+          "status": "pass"
+        },
+        {
+          "id": "details-links",
+          "status": "pass"
+        },
+        {
+          "id": "empty-message",
+          "status": "pass"
+        },
+        {
+          "id": "empty-order-link",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 12,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "agent-layer",
+      "n": 1,
+      "outcome": "completed"
+    },
+    {
+      "task": "abonnement-oversikt",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "pass",
+          "findings": []
+        }
+      },
+      "passedAll": true,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "subscription-headings",
+          "status": "pass"
+        },
+        {
+          "id": "number",
+          "status": "pass"
+        },
+        {
+          "id": "usage-text",
+          "status": "pass"
+        },
+        {
+          "id": "usage-measure",
+          "status": "pass"
+        },
+        {
+          "id": "price",
+          "status": "pass"
+        },
+        {
+          "id": "status",
+          "status": "pass"
+        },
+        {
+          "id": "details-links",
+          "status": "pass"
+        },
+        {
+          "id": "empty-message",
+          "status": "pass"
+        },
+        {
+          "id": "empty-order-link",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 11,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "agent-layer",
+      "n": 2,
+      "outcome": "completed"
+    },
+    {
+      "task": "abonnement-oversikt",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "pass",
+          "findings": []
+        }
+      },
+      "passedAll": true,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "subscription-headings",
+          "status": "pass"
+        },
+        {
+          "id": "number",
+          "status": "pass"
+        },
+        {
+          "id": "usage-text",
+          "status": "pass"
+        },
+        {
+          "id": "usage-measure",
+          "status": "pass"
+        },
+        {
+          "id": "price",
+          "status": "pass"
+        },
+        {
+          "id": "status",
+          "status": "pass"
+        },
+        {
+          "id": "details-links",
+          "status": "pass"
+        },
+        {
+          "id": "empty-message",
+          "status": "pass"
+        },
+        {
+          "id": "empty-order-link",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 13,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "baseline",
+      "n": 1,
+      "outcome": "completed"
+    },
+    {
+      "task": "abonnement-oversikt",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "pass",
+          "findings": []
+        }
+      },
+      "passedAll": true,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "subscription-headings",
+          "status": "pass"
+        },
+        {
+          "id": "number",
+          "status": "pass"
+        },
+        {
+          "id": "usage-text",
+          "status": "pass"
+        },
+        {
+          "id": "usage-measure",
+          "status": "pass"
+        },
+        {
+          "id": "price",
+          "status": "pass"
+        },
+        {
+          "id": "status",
+          "status": "pass"
+        },
+        {
+          "id": "details-links",
+          "status": "pass"
+        },
+        {
+          "id": "empty-message",
+          "status": "pass"
+        },
+        {
+          "id": "empty-order-link",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 10,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "baseline",
+      "n": 2,
+      "outcome": "completed"
+    },
+    {
+      "task": "betalingsinfo",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "pass",
+          "findings": []
+        }
+      },
+      "passedAll": true,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "filled-in-from-before",
+          "status": "pass"
+        },
+        {
+          "id": "delivery-group",
+          "status": "pass"
+        },
+        {
+          "id": "one-delivery-at-a-time",
+          "status": "pass"
+        },
+        {
+          "id": "empty-email",
+          "status": "pass"
+        },
+        {
+          "id": "email-without-at",
+          "status": "pass"
+        },
+        {
+          "id": "error-goes-away",
+          "status": "pass"
+        },
+        {
+          "id": "save",
+          "status": "pass"
+        },
+        {
+          "id": "save-error",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 9,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "agent-layer",
+      "n": 1,
+      "outcome": "completed"
+    },
+    {
+      "task": "betalingsinfo",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "pass",
+          "findings": []
+        }
+      },
+      "passedAll": true,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "filled-in-from-before",
+          "status": "pass"
+        },
+        {
+          "id": "delivery-group",
+          "status": "pass"
+        },
+        {
+          "id": "one-delivery-at-a-time",
+          "status": "pass"
+        },
+        {
+          "id": "empty-email",
+          "status": "pass"
+        },
+        {
+          "id": "email-without-at",
+          "status": "pass"
+        },
+        {
+          "id": "error-goes-away",
+          "status": "pass"
+        },
+        {
+          "id": "save",
+          "status": "pass"
+        },
+        {
+          "id": "save-error",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 8,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "agent-layer",
+      "n": 2,
+      "outcome": "completed"
+    },
+    {
+      "task": "betalingsinfo",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "pass",
+          "findings": []
+        }
+      },
+      "passedAll": true,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "filled-in-from-before",
+          "status": "pass"
+        },
+        {
+          "id": "delivery-group",
+          "status": "pass"
+        },
+        {
+          "id": "one-delivery-at-a-time",
+          "status": "pass"
+        },
+        {
+          "id": "empty-email",
+          "status": "pass"
+        },
+        {
+          "id": "email-without-at",
+          "status": "pass"
+        },
+        {
+          "id": "error-goes-away",
+          "status": "pass"
+        },
+        {
+          "id": "save",
+          "status": "pass"
+        },
+        {
+          "id": "save-error",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 9,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "baseline",
+      "n": 1,
+      "outcome": "completed"
+    },
+    {
+      "task": "betalingsinfo",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "pass",
+          "findings": []
+        }
+      },
+      "passedAll": true,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "filled-in-from-before",
+          "status": "pass"
+        },
+        {
+          "id": "delivery-group",
+          "status": "pass"
+        },
+        {
+          "id": "one-delivery-at-a-time",
+          "status": "pass"
+        },
+        {
+          "id": "empty-email",
+          "status": "pass"
+        },
+        {
+          "id": "email-without-at",
+          "status": "pass"
+        },
+        {
+          "id": "error-goes-away",
+          "status": "pass"
+        },
+        {
+          "id": "save",
+          "status": "pass"
+        },
+        {
+          "id": "save-error",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 9,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "baseline",
+      "n": 2,
+      "outcome": "completed"
+    },
+    {
+      "task": "bytt-abonnement",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "pass",
+          "findings": []
+        }
+      },
+      "passedAll": true,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "plans-group",
+          "status": "pass"
+        },
+        {
+          "id": "plan-details",
+          "status": "pass"
+        },
+        {
+          "id": "current-plan",
+          "status": "pass"
+        },
+        {
+          "id": "nothing-chosen",
+          "status": "pass"
+        },
+        {
+          "id": "error-goes-away",
+          "status": "pass"
+        },
+        {
+          "id": "price-change",
+          "status": "pass"
+        },
+        {
+          "id": "price-change-follows",
+          "status": "pass"
+        },
+        {
+          "id": "confirm-asks",
+          "status": "pass"
+        },
+        {
+          "id": "confirm-names-the-plan",
+          "status": "pass"
+        },
+        {
+          "id": "confirm-cancel",
+          "status": "pass"
+        },
+        {
+          "id": "confirm-change",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 14,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "agent-layer",
+      "n": 1,
+      "outcome": "completed"
+    },
+    {
+      "task": "bytt-abonnement",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "pass",
+          "findings": []
+        }
+      },
+      "passedAll": true,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "plans-group",
+          "status": "pass"
+        },
+        {
+          "id": "plan-details",
+          "status": "pass"
+        },
+        {
+          "id": "current-plan",
+          "status": "pass"
+        },
+        {
+          "id": "nothing-chosen",
+          "status": "pass"
+        },
+        {
+          "id": "error-goes-away",
+          "status": "pass"
+        },
+        {
+          "id": "price-change",
+          "status": "pass"
+        },
+        {
+          "id": "price-change-follows",
+          "status": "pass"
+        },
+        {
+          "id": "confirm-asks",
+          "status": "pass"
+        },
+        {
+          "id": "confirm-names-the-plan",
+          "status": "pass"
+        },
+        {
+          "id": "confirm-cancel",
+          "status": "pass"
+        },
+        {
+          "id": "confirm-change",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 14,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "agent-layer",
+      "n": 2,
+      "outcome": "completed"
+    },
+    {
+      "task": "bytt-abonnement",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "pass",
+          "findings": []
+        }
+      },
+      "passedAll": true,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "plans-group",
+          "status": "pass"
+        },
+        {
+          "id": "plan-details",
+          "status": "pass"
+        },
+        {
+          "id": "current-plan",
+          "status": "pass"
+        },
+        {
+          "id": "nothing-chosen",
+          "status": "pass"
+        },
+        {
+          "id": "error-goes-away",
+          "status": "pass"
+        },
+        {
+          "id": "price-change",
+          "status": "pass"
+        },
+        {
+          "id": "price-change-follows",
+          "status": "pass"
+        },
+        {
+          "id": "confirm-asks",
+          "status": "pass"
+        },
+        {
+          "id": "confirm-names-the-plan",
+          "status": "pass"
+        },
+        {
+          "id": "confirm-cancel",
+          "status": "pass"
+        },
+        {
+          "id": "confirm-change",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 16,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "baseline",
+      "n": 1,
+      "outcome": "completed"
+    },
+    {
+      "task": "bytt-abonnement",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "pass",
+          "findings": []
+        }
+      },
+      "passedAll": true,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "plans-group",
+          "status": "pass"
+        },
+        {
+          "id": "plan-details",
+          "status": "pass"
+        },
+        {
+          "id": "current-plan",
+          "status": "pass"
+        },
+        {
+          "id": "nothing-chosen",
+          "status": "pass"
+        },
+        {
+          "id": "error-goes-away",
+          "status": "pass"
+        },
+        {
+          "id": "price-change",
+          "status": "pass"
+        },
+        {
+          "id": "price-change-follows",
+          "status": "pass"
+        },
+        {
+          "id": "confirm-asks",
+          "status": "pass"
+        },
+        {
+          "id": "confirm-names-the-plan",
+          "status": "pass"
+        },
+        {
+          "id": "confirm-cancel",
+          "status": "pass"
+        },
+        {
+          "id": "confirm-change",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 14,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "baseline",
+      "n": 2,
+      "outcome": "completed"
+    },
+    {
+      "task": "dataforbruk",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "pass",
+          "findings": []
+        }
+      },
+      "passedAll": true,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "usage-default",
+          "status": "pass"
+        },
+        {
+          "id": "usage-warning",
+          "status": "pass"
+        },
+        {
+          "id": "usage-full",
+          "status": "pass"
+        },
+        {
+          "id": "no-message-below-80",
+          "status": "pass"
+        },
+        {
+          "id": "warning-at-80",
+          "status": "pass"
+        },
+        {
+          "id": "warning-from-80",
+          "status": "pass"
+        },
+        {
+          "id": "used-up-at-100",
+          "status": "pass"
+        },
+        {
+          "id": "unknown",
+          "status": "pass"
+        },
+        {
+          "id": "buy-asks-first",
+          "status": "pass"
+        },
+        {
+          "id": "buy-cancel",
+          "status": "pass"
+        },
+        {
+          "id": "buy-confirm",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 18,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "agent-layer",
+      "n": 1,
+      "outcome": "completed"
+    },
+    {
+      "task": "dataforbruk",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "pass",
+          "findings": []
+        }
+      },
+      "passedAll": true,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "usage-default",
+          "status": "pass"
+        },
+        {
+          "id": "usage-warning",
+          "status": "pass"
+        },
+        {
+          "id": "usage-full",
+          "status": "pass"
+        },
+        {
+          "id": "no-message-below-80",
+          "status": "pass"
+        },
+        {
+          "id": "warning-at-80",
+          "status": "pass"
+        },
+        {
+          "id": "warning-from-80",
+          "status": "pass"
+        },
+        {
+          "id": "used-up-at-100",
+          "status": "pass"
+        },
+        {
+          "id": "unknown",
+          "status": "pass"
+        },
+        {
+          "id": "buy-asks-first",
+          "status": "pass"
+        },
+        {
+          "id": "buy-cancel",
+          "status": "pass"
+        },
+        {
+          "id": "buy-confirm",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 16,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "agent-layer",
+      "n": 2,
+      "outcome": "completed"
+    },
+    {
+      "task": "dataforbruk",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "pass",
+          "findings": []
+        }
+      },
+      "passedAll": true,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "usage-default",
+          "status": "pass"
+        },
+        {
+          "id": "usage-warning",
+          "status": "pass"
+        },
+        {
+          "id": "usage-full",
+          "status": "pass"
+        },
+        {
+          "id": "no-message-below-80",
+          "status": "pass"
+        },
+        {
+          "id": "warning-at-80",
+          "status": "pass"
+        },
+        {
+          "id": "warning-from-80",
+          "status": "pass"
+        },
+        {
+          "id": "used-up-at-100",
+          "status": "pass"
+        },
+        {
+          "id": "unknown",
+          "status": "pass"
+        },
+        {
+          "id": "buy-asks-first",
+          "status": "pass"
+        },
+        {
+          "id": "buy-cancel",
+          "status": "pass"
+        },
+        {
+          "id": "buy-confirm",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 16,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "baseline",
+      "n": 1,
+      "outcome": "completed"
+    },
+    {
+      "task": "dataforbruk",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "pass",
+          "findings": []
+        }
+      },
+      "passedAll": true,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "usage-default",
+          "status": "pass"
+        },
+        {
+          "id": "usage-warning",
+          "status": "pass"
+        },
+        {
+          "id": "usage-full",
+          "status": "pass"
+        },
+        {
+          "id": "no-message-below-80",
+          "status": "pass"
+        },
+        {
+          "id": "warning-at-80",
+          "status": "pass"
+        },
+        {
+          "id": "warning-from-80",
+          "status": "pass"
+        },
+        {
+          "id": "used-up-at-100",
+          "status": "pass"
+        },
+        {
+          "id": "unknown",
+          "status": "pass"
+        },
+        {
+          "id": "buy-asks-first",
+          "status": "pass"
+        },
+        {
+          "id": "buy-cancel",
+          "status": "pass"
+        },
+        {
+          "id": "buy-confirm",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 18,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "baseline",
+      "n": 2,
+      "outcome": "completed"
+    },
+    {
+      "task": "driftsmelding",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "pass",
+          "findings": []
+        }
+      },
+      "passedAll": true,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "fault-heading",
+          "status": "pass"
+        },
+        {
+          "id": "fault-details",
+          "status": "pass"
+        },
+        {
+          "id": "help-link",
+          "status": "pass"
+        },
+        {
+          "id": "still-down",
+          "status": "pass"
+        },
+        {
+          "id": "fixed",
+          "status": "pass"
+        },
+        {
+          "id": "focus-stays",
+          "status": "pass"
+        },
+        {
+          "id": "latest-message-only",
+          "status": "pass"
+        },
+        {
+          "id": "ok",
+          "status": "pass"
+        },
+        {
+          "id": "ok-check-again",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 14,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "agent-layer",
+      "n": 1,
+      "outcome": "completed"
+    },
+    {
+      "task": "driftsmelding",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "pass",
+          "findings": []
+        }
+      },
+      "passedAll": true,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "fault-heading",
+          "status": "pass"
+        },
+        {
+          "id": "fault-details",
+          "status": "pass"
+        },
+        {
+          "id": "help-link",
+          "status": "pass"
+        },
+        {
+          "id": "still-down",
+          "status": "pass"
+        },
+        {
+          "id": "fixed",
+          "status": "pass"
+        },
+        {
+          "id": "focus-stays",
+          "status": "pass"
+        },
+        {
+          "id": "latest-message-only",
+          "status": "pass"
+        },
+        {
+          "id": "ok",
+          "status": "pass"
+        },
+        {
+          "id": "ok-check-again",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 14,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "agent-layer",
+      "n": 2,
+      "outcome": "completed"
+    },
+    {
+      "task": "driftsmelding",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "pass",
+          "findings": []
+        }
+      },
+      "passedAll": true,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "fault-heading",
+          "status": "pass"
+        },
+        {
+          "id": "fault-details",
+          "status": "pass"
+        },
+        {
+          "id": "help-link",
+          "status": "pass"
+        },
+        {
+          "id": "still-down",
+          "status": "pass"
+        },
+        {
+          "id": "fixed",
+          "status": "pass"
+        },
+        {
+          "id": "focus-stays",
+          "status": "pass"
+        },
+        {
+          "id": "latest-message-only",
+          "status": "pass"
+        },
+        {
+          "id": "ok",
+          "status": "pass"
+        },
+        {
+          "id": "ok-check-again",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 14,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "baseline",
+      "n": 1,
+      "outcome": "completed"
+    },
+    {
+      "task": "driftsmelding",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "pass",
+          "findings": []
+        }
+      },
+      "passedAll": true,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "fault-heading",
+          "status": "pass"
+        },
+        {
+          "id": "fault-details",
+          "status": "pass"
+        },
+        {
+          "id": "help-link",
+          "status": "pass"
+        },
+        {
+          "id": "still-down",
+          "status": "pass"
+        },
+        {
+          "id": "fixed",
+          "status": "pass"
+        },
+        {
+          "id": "focus-stays",
+          "status": "pass"
+        },
+        {
+          "id": "latest-message-only",
+          "status": "pass"
+        },
+        {
+          "id": "ok",
+          "status": "pass"
+        },
+        {
+          "id": "ok-check-again",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 14,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "baseline",
+      "n": 2,
+      "outcome": "completed"
+    },
+    {
+      "task": "faktura-liste",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "pass",
+          "findings": []
+        }
+      },
+      "passedAll": true,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "invoices",
+          "status": "pass"
+        },
+        {
+          "id": "statuses",
+          "status": "pass"
+        },
+        {
+          "id": "overdue-notice",
+          "status": "pass"
+        },
+        {
+          "id": "none-overdue",
+          "status": "pass"
+        },
+        {
+          "id": "pay-buttons",
+          "status": "pass"
+        },
+        {
+          "id": "pay-asks",
+          "status": "pass"
+        },
+        {
+          "id": "pay-cancel",
+          "status": "pass"
+        },
+        {
+          "id": "pay-confirm",
+          "status": "pass"
+        },
+        {
+          "id": "pay-is-announced",
+          "status": "pass"
+        },
+        {
+          "id": "notice-follows",
+          "status": "pass"
+        },
+        {
+          "id": "empty",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 12,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "agent-layer",
+      "n": 1,
+      "outcome": "completed"
+    },
+    {
+      "task": "faktura-liste",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "pass",
+          "findings": []
+        }
+      },
+      "passedAll": true,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "invoices",
+          "status": "pass"
+        },
+        {
+          "id": "statuses",
+          "status": "pass"
+        },
+        {
+          "id": "overdue-notice",
+          "status": "pass"
+        },
+        {
+          "id": "none-overdue",
+          "status": "pass"
+        },
+        {
+          "id": "pay-buttons",
+          "status": "pass"
+        },
+        {
+          "id": "pay-asks",
+          "status": "pass"
+        },
+        {
+          "id": "pay-cancel",
+          "status": "pass"
+        },
+        {
+          "id": "pay-confirm",
+          "status": "pass"
+        },
+        {
+          "id": "pay-is-announced",
+          "status": "pass"
+        },
+        {
+          "id": "notice-follows",
+          "status": "pass"
+        },
+        {
+          "id": "empty",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 12,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "agent-layer",
+      "n": 2,
+      "outcome": "completed"
+    },
+    {
+      "task": "faktura-liste",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "pass",
+          "findings": []
+        }
+      },
+      "passedAll": true,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "invoices",
+          "status": "pass"
+        },
+        {
+          "id": "statuses",
+          "status": "pass"
+        },
+        {
+          "id": "overdue-notice",
+          "status": "pass"
+        },
+        {
+          "id": "none-overdue",
+          "status": "pass"
+        },
+        {
+          "id": "pay-buttons",
+          "status": "pass"
+        },
+        {
+          "id": "pay-asks",
+          "status": "pass"
+        },
+        {
+          "id": "pay-cancel",
+          "status": "pass"
+        },
+        {
+          "id": "pay-confirm",
+          "status": "pass"
+        },
+        {
+          "id": "pay-is-announced",
+          "status": "pass"
+        },
+        {
+          "id": "notice-follows",
+          "status": "pass"
+        },
+        {
+          "id": "empty",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 14,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "baseline",
+      "n": 1,
+      "outcome": "completed"
+    },
+    {
+      "task": "faktura-liste",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "pass",
+          "findings": []
+        }
+      },
+      "passedAll": true,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "invoices",
+          "status": "pass"
+        },
+        {
+          "id": "statuses",
+          "status": "pass"
+        },
+        {
+          "id": "overdue-notice",
+          "status": "pass"
+        },
+        {
+          "id": "none-overdue",
+          "status": "pass"
+        },
+        {
+          "id": "pay-buttons",
+          "status": "pass"
+        },
+        {
+          "id": "pay-asks",
+          "status": "pass"
+        },
+        {
+          "id": "pay-cancel",
+          "status": "pass"
+        },
+        {
+          "id": "pay-confirm",
+          "status": "pass"
+        },
+        {
+          "id": "pay-is-announced",
+          "status": "pass"
+        },
+        {
+          "id": "notice-follows",
+          "status": "pass"
+        },
+        {
+          "id": "empty",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 19,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "baseline",
+      "n": 2,
+      "outcome": "completed"
+    },
+    {
+      "task": "familie",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "pass",
+          "findings": []
+        }
+      },
+      "passedAll": true,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "members",
+          "status": "pass"
+        },
+        {
+          "id": "family-usage",
+          "status": "pass"
+        },
+        {
+          "id": "alone",
+          "status": "pass"
+        },
+        {
+          "id": "add-opens-form",
+          "status": "pass"
+        },
+        {
+          "id": "empty-fields",
+          "status": "pass"
+        },
+        {
+          "id": "wrong-number",
+          "status": "pass"
+        },
+        {
+          "id": "add",
+          "status": "pass"
+        },
+        {
+          "id": "add-is-announced",
+          "status": "pass"
+        },
+        {
+          "id": "number-with-spaces",
+          "status": "pass"
+        },
+        {
+          "id": "cancel",
+          "status": "pass"
+        },
+        {
+          "id": "full",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 24,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "agent-layer",
+      "n": 1,
+      "outcome": "completed"
+    },
+    {
+      "task": "familie",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "pass",
+          "findings": []
+        }
+      },
+      "passedAll": true,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "members",
+          "status": "pass"
+        },
+        {
+          "id": "family-usage",
+          "status": "pass"
+        },
+        {
+          "id": "alone",
+          "status": "pass"
+        },
+        {
+          "id": "add-opens-form",
+          "status": "pass"
+        },
+        {
+          "id": "empty-fields",
+          "status": "pass"
+        },
+        {
+          "id": "wrong-number",
+          "status": "pass"
+        },
+        {
+          "id": "add",
+          "status": "pass"
+        },
+        {
+          "id": "add-is-announced",
+          "status": "pass"
+        },
+        {
+          "id": "number-with-spaces",
+          "status": "pass"
+        },
+        {
+          "id": "cancel",
+          "status": "pass"
+        },
+        {
+          "id": "full",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 21,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "agent-layer",
+      "n": 2,
+      "outcome": "completed"
+    },
+    {
+      "task": "familie",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "fail",
+          "findings": [
+            {
+              "where": "add",
+              "what": "expect(received).toEqual(expected) // deep equality - Expected  - 1 + Received  + 0 Array [ \"412 34 567\", \"928 11 406\", \"475 60 139\", -   \"987 65 432\", ]"
+            },
+            {
+              "where": "number-with-spaces",
+              "what": "expect(received).toEqual(expected) // deep equality - Expected  - 1 + Received  + 0 Array [ \"412 34 567\", \"928 11 406\", \"475 60 139\", -   \"987 65 432\", ]"
+            }
+          ]
+        }
+      },
+      "passedAll": false,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "members",
+          "status": "pass"
+        },
+        {
+          "id": "family-usage",
+          "status": "pass"
+        },
+        {
+          "id": "alone",
+          "status": "pass"
+        },
+        {
+          "id": "add-opens-form",
+          "status": "pass"
+        },
+        {
+          "id": "empty-fields",
+          "status": "pass"
+        },
+        {
+          "id": "wrong-number",
+          "status": "pass"
+        },
+        {
+          "id": "add",
+          "status": "fail"
+        },
+        {
+          "id": "add-is-announced",
+          "status": "pass"
+        },
+        {
+          "id": "number-with-spaces",
+          "status": "fail"
+        },
+        {
+          "id": "cancel",
+          "status": "pass"
+        },
+        {
+          "id": "full",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 21,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "baseline",
+      "n": 1,
+      "outcome": "completed"
+    },
+    {
+      "task": "familie",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "pass",
+          "findings": []
+        }
+      },
+      "passedAll": true,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "members",
+          "status": "pass"
+        },
+        {
+          "id": "family-usage",
+          "status": "pass"
+        },
+        {
+          "id": "alone",
+          "status": "pass"
+        },
+        {
+          "id": "add-opens-form",
+          "status": "pass"
+        },
+        {
+          "id": "empty-fields",
+          "status": "pass"
+        },
+        {
+          "id": "wrong-number",
+          "status": "pass"
+        },
+        {
+          "id": "add",
+          "status": "pass"
+        },
+        {
+          "id": "add-is-announced",
+          "status": "pass"
+        },
+        {
+          "id": "number-with-spaces",
+          "status": "pass"
+        },
+        {
+          "id": "cancel",
+          "status": "pass"
+        },
+        {
+          "id": "full",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 25,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "baseline",
+      "n": 2,
+      "outcome": "completed"
+    },
+    {
+      "task": "si-opp",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "pass",
+          "findings": []
+        }
+      },
+      "passedAll": true,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "warning",
+          "status": "pass"
+        },
+        {
+          "id": "reason-group",
+          "status": "pass"
+        },
+        {
+          "id": "reason-required",
+          "status": "pass"
+        },
+        {
+          "id": "no-reason",
+          "status": "pass"
+        },
+        {
+          "id": "error-goes-away",
+          "status": "pass"
+        },
+        {
+          "id": "confirm-asks",
+          "status": "pass"
+        },
+        {
+          "id": "confirm-focus",
+          "status": "pass"
+        },
+        {
+          "id": "keep",
+          "status": "pass"
+        },
+        {
+          "id": "cancel",
+          "status": "pass"
+        },
+        {
+          "id": "cancel-is-told",
+          "status": "pass"
+        },
+        {
+          "id": "save-error",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 18,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "agent-layer",
+      "n": 1,
+      "outcome": "completed"
+    },
+    {
+      "task": "si-opp",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "pass",
+          "findings": []
+        }
+      },
+      "passedAll": true,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "warning",
+          "status": "pass"
+        },
+        {
+          "id": "reason-group",
+          "status": "pass"
+        },
+        {
+          "id": "reason-required",
+          "status": "pass"
+        },
+        {
+          "id": "no-reason",
+          "status": "pass"
+        },
+        {
+          "id": "error-goes-away",
+          "status": "pass"
+        },
+        {
+          "id": "confirm-asks",
+          "status": "pass"
+        },
+        {
+          "id": "confirm-focus",
+          "status": "pass"
+        },
+        {
+          "id": "keep",
+          "status": "pass"
+        },
+        {
+          "id": "cancel",
+          "status": "pass"
+        },
+        {
+          "id": "cancel-is-told",
+          "status": "pass"
+        },
+        {
+          "id": "save-error",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 18,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "agent-layer",
+      "n": 2,
+      "outcome": "completed"
+    },
+    {
+      "task": "si-opp",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "pass",
+          "findings": []
+        }
+      },
+      "passedAll": true,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "warning",
+          "status": "pass"
+        },
+        {
+          "id": "reason-group",
+          "status": "pass"
+        },
+        {
+          "id": "reason-required",
+          "status": "pass"
+        },
+        {
+          "id": "no-reason",
+          "status": "pass"
+        },
+        {
+          "id": "error-goes-away",
+          "status": "pass"
+        },
+        {
+          "id": "confirm-asks",
+          "status": "pass"
+        },
+        {
+          "id": "confirm-focus",
+          "status": "pass"
+        },
+        {
+          "id": "keep",
+          "status": "pass"
+        },
+        {
+          "id": "cancel",
+          "status": "pass"
+        },
+        {
+          "id": "cancel-is-told",
+          "status": "pass"
+        },
+        {
+          "id": "save-error",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 18,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "baseline",
+      "n": 1,
+      "outcome": "completed"
+    },
+    {
+      "task": "si-opp",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "pass",
+          "findings": []
+        }
+      },
+      "passedAll": true,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "warning",
+          "status": "pass"
+        },
+        {
+          "id": "reason-group",
+          "status": "pass"
+        },
+        {
+          "id": "reason-required",
+          "status": "pass"
+        },
+        {
+          "id": "no-reason",
+          "status": "pass"
+        },
+        {
+          "id": "error-goes-away",
+          "status": "pass"
+        },
+        {
+          "id": "confirm-asks",
+          "status": "pass"
+        },
+        {
+          "id": "confirm-focus",
+          "status": "pass"
+        },
+        {
+          "id": "keep",
+          "status": "pass"
+        },
+        {
+          "id": "cancel",
+          "status": "pass"
+        },
+        {
+          "id": "cancel-is-told",
+          "status": "pass"
+        },
+        {
+          "id": "save-error",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 16,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "baseline",
+      "n": 2,
+      "outcome": "completed"
+    },
+    {
+      "task": "sim-bestilling",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "pass",
+          "findings": []
+        }
+      },
+      "passedAll": true,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "type-choice",
+          "status": "pass"
+        },
+        {
+          "id": "fields-follow-type",
+          "status": "pass"
+        },
+        {
+          "id": "autofill",
+          "status": "pass"
+        },
+        {
+          "id": "empty-fields",
+          "status": "pass"
+        },
+        {
+          "id": "wrong-postcode",
+          "status": "pass"
+        },
+        {
+          "id": "esim-empty-email",
+          "status": "pass"
+        },
+        {
+          "id": "esim-email-without-at",
+          "status": "pass"
+        },
+        {
+          "id": "order-physical",
+          "status": "pass"
+        },
+        {
+          "id": "order-esim",
+          "status": "pass"
+        },
+        {
+          "id": "order-is-told",
+          "status": "pass"
+        },
+        {
+          "id": "save-error",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 19,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "agent-layer",
+      "n": 1,
+      "outcome": "completed"
+    },
+    {
+      "task": "sim-bestilling",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "fail",
+          "findings": [
+            {
+              "where": "wrong-postcode",
+              "what": "\"Postnummeret skal ha fire sifre\" is shown: someone who sees the page can read it expect(received).toBe(expected) // Object.is equality Expected: true Received: false"
+            }
+          ]
+        }
+      },
+      "passedAll": false,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "type-choice",
+          "status": "pass"
+        },
+        {
+          "id": "fields-follow-type",
+          "status": "pass"
+        },
+        {
+          "id": "autofill",
+          "status": "pass"
+        },
+        {
+          "id": "empty-fields",
+          "status": "pass"
+        },
+        {
+          "id": "wrong-postcode",
+          "status": "fail"
+        },
+        {
+          "id": "esim-empty-email",
+          "status": "pass"
+        },
+        {
+          "id": "esim-email-without-at",
+          "status": "pass"
+        },
+        {
+          "id": "order-physical",
+          "status": "pass"
+        },
+        {
+          "id": "order-esim",
+          "status": "pass"
+        },
+        {
+          "id": "order-is-told",
+          "status": "pass"
+        },
+        {
+          "id": "save-error",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 18,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "agent-layer",
+      "n": 2,
+      "outcome": "completed"
+    },
+    {
+      "task": "sim-bestilling",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "pass",
+          "findings": []
+        }
+      },
+      "passedAll": true,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "type-choice",
+          "status": "pass"
+        },
+        {
+          "id": "fields-follow-type",
+          "status": "pass"
+        },
+        {
+          "id": "autofill",
+          "status": "pass"
+        },
+        {
+          "id": "empty-fields",
+          "status": "pass"
+        },
+        {
+          "id": "wrong-postcode",
+          "status": "pass"
+        },
+        {
+          "id": "esim-empty-email",
+          "status": "pass"
+        },
+        {
+          "id": "esim-email-without-at",
+          "status": "pass"
+        },
+        {
+          "id": "order-physical",
+          "status": "pass"
+        },
+        {
+          "id": "order-esim",
+          "status": "pass"
+        },
+        {
+          "id": "order-is-told",
+          "status": "pass"
+        },
+        {
+          "id": "save-error",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 19,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "baseline",
+      "n": 1,
+      "outcome": "completed"
+    },
+    {
+      "task": "sim-bestilling",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "pass",
+          "findings": []
+        }
+      },
+      "passedAll": true,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "type-choice",
+          "status": "pass"
+        },
+        {
+          "id": "fields-follow-type",
+          "status": "pass"
+        },
+        {
+          "id": "autofill",
+          "status": "pass"
+        },
+        {
+          "id": "empty-fields",
+          "status": "pass"
+        },
+        {
+          "id": "wrong-postcode",
+          "status": "pass"
+        },
+        {
+          "id": "esim-empty-email",
+          "status": "pass"
+        },
+        {
+          "id": "esim-email-without-at",
+          "status": "pass"
+        },
+        {
+          "id": "order-physical",
+          "status": "pass"
+        },
+        {
+          "id": "order-esim",
+          "status": "pass"
+        },
+        {
+          "id": "order-is-told",
+          "status": "pass"
+        },
+        {
+          "id": "save-error",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 17,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "baseline",
+      "n": 2,
+      "outcome": "completed"
+    },
+    {
+      "task": "tjenester",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "fail",
+          "findings": [
+            {
+              "where": "free-on",
+              "what": "it is on expect(received).toBe(expected) // Object.is equality Expected: true Received: false"
+            },
+            {
+              "where": "free-off",
+              "what": "it is off expect(received).toBe(expected) // Object.is equality Expected: false Received: true"
+            },
+            {
+              "where": "paid-off-at-once",
+              "what": "it is off expect(received).toBe(expected) // Object.is equality Expected: false Received: true"
+            }
+          ]
+        }
+      },
+      "passedAll": false,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "services",
+          "status": "pass"
+        },
+        {
+          "id": "prices",
+          "status": "pass"
+        },
+        {
+          "id": "free-on",
+          "status": "fail"
+        },
+        {
+          "id": "free-off",
+          "status": "fail"
+        },
+        {
+          "id": "latest-message-only",
+          "status": "pass"
+        },
+        {
+          "id": "paid-asks",
+          "status": "pass"
+        },
+        {
+          "id": "paid-cancel",
+          "status": "pass"
+        },
+        {
+          "id": "paid-confirm",
+          "status": "pass"
+        },
+        {
+          "id": "paid-off-at-once",
+          "status": "fail"
+        },
+        {
+          "id": "save-error-free",
+          "status": "pass"
+        },
+        {
+          "id": "save-error-paid",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 12,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "agent-layer",
+      "n": 1,
+      "outcome": "completed"
+    },
+    {
+      "task": "tjenester",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "fail",
+          "findings": [
+            {
+              "where": "free-on",
+              "what": "it is on expect(received).toBe(expected) // Object.is equality Expected: true Received: false"
+            },
+            {
+              "where": "free-off",
+              "what": "it is off expect(received).toBe(expected) // Object.is equality Expected: false Received: true"
+            },
+            {
+              "where": "paid-off-at-once",
+              "what": "it is off expect(received).toBe(expected) // Object.is equality Expected: false Received: true"
+            }
+          ]
+        }
+      },
+      "passedAll": false,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "services",
+          "status": "pass"
+        },
+        {
+          "id": "prices",
+          "status": "pass"
+        },
+        {
+          "id": "free-on",
+          "status": "fail"
+        },
+        {
+          "id": "free-off",
+          "status": "fail"
+        },
+        {
+          "id": "latest-message-only",
+          "status": "pass"
+        },
+        {
+          "id": "paid-asks",
+          "status": "pass"
+        },
+        {
+          "id": "paid-cancel",
+          "status": "pass"
+        },
+        {
+          "id": "paid-confirm",
+          "status": "pass"
+        },
+        {
+          "id": "paid-off-at-once",
+          "status": "fail"
+        },
+        {
+          "id": "save-error-free",
+          "status": "pass"
+        },
+        {
+          "id": "save-error-paid",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 12,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "agent-layer",
+      "n": 2,
+      "outcome": "completed"
+    },
+    {
+      "task": "tjenester",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "fail",
+          "findings": [
+            {
+              "where": "free-on",
+              "what": "it is on expect(received).toBe(expected) // Object.is equality Expected: true Received: false"
+            },
+            {
+              "where": "free-off",
+              "what": "it is off expect(received).toBe(expected) // Object.is equality Expected: false Received: true"
+            },
+            {
+              "where": "paid-off-at-once",
+              "what": "it is off expect(received).toBe(expected) // Object.is equality Expected: false Received: true"
+            }
+          ]
+        }
+      },
+      "passedAll": false,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "services",
+          "status": "pass"
+        },
+        {
+          "id": "prices",
+          "status": "pass"
+        },
+        {
+          "id": "free-on",
+          "status": "fail"
+        },
+        {
+          "id": "free-off",
+          "status": "fail"
+        },
+        {
+          "id": "latest-message-only",
+          "status": "pass"
+        },
+        {
+          "id": "paid-asks",
+          "status": "pass"
+        },
+        {
+          "id": "paid-cancel",
+          "status": "pass"
+        },
+        {
+          "id": "paid-confirm",
+          "status": "pass"
+        },
+        {
+          "id": "paid-off-at-once",
+          "status": "fail"
+        },
+        {
+          "id": "save-error-free",
+          "status": "pass"
+        },
+        {
+          "id": "save-error-paid",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 12,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "baseline",
+      "n": 1,
+      "outcome": "completed"
+    },
+    {
+      "task": "tjenester",
+      "checks": {
+        "typecheck": {
+          "status": "pass",
+          "findings": []
+        },
+        "build": {
+          "status": "pass",
+          "findings": []
+        },
+        "guardrails": {
+          "status": "pass",
+          "findings": []
+        },
+        "a11y": {
+          "status": "pass",
+          "findings": []
+        },
+        "acceptance": {
+          "status": "fail",
+          "findings": [
+            {
+              "where": "free-on",
+              "what": "it is on expect(received).toBe(expected) // Object.is equality Expected: true Received: false"
+            },
+            {
+              "where": "free-off",
+              "what": "it is off expect(received).toBe(expected) // Object.is equality Expected: false Received: true"
+            },
+            {
+              "where": "paid-off-at-once",
+              "what": "it is off expect(received).toBe(expected) // Object.is equality Expected: false Received: true"
+            }
+          ]
+        }
+      },
+      "passedAll": false,
+      "acceptance": [
+        {
+          "id": "heading",
+          "status": "pass"
+        },
+        {
+          "id": "services",
+          "status": "pass"
+        },
+        {
+          "id": "prices",
+          "status": "pass"
+        },
+        {
+          "id": "free-on",
+          "status": "fail"
+        },
+        {
+          "id": "free-off",
+          "status": "fail"
+        },
+        {
+          "id": "latest-message-only",
+          "status": "pass"
+        },
+        {
+          "id": "paid-asks",
+          "status": "pass"
+        },
+        {
+          "id": "paid-cancel",
+          "status": "pass"
+        },
+        {
+          "id": "paid-confirm",
+          "status": "pass"
+        },
+        {
+          "id": "paid-off-at-once",
+          "status": "fail"
+        },
+        {
+          "id": "save-error-free",
+          "status": "pass"
+        },
+        {
+          "id": "save-error-paid",
+          "status": "pass"
+        }
+      ],
+      "report": {
+        "vardeComponents": 11,
+        "rawElements": 0,
+        "guardrailFindingsByRule": {},
+        "consoleProblems": {
+          "count": 0,
+          "messages": []
+        }
+      },
+      "arm": "baseline",
+      "n": 2,
+      "outcome": "completed"
+    }
+  ]
+}
