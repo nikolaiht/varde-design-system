@@ -113,16 +113,26 @@ export function workSentence(round: RoundView): string {
 }
 
 /**
- * The headline of a round, in sentences: how many runs of each arm passed every check, each count
- * with its own number of runs; whether that is a difference; and what the round does show.
+ * The headline of a round, in sentences. The first holds both things a round measures of a run,
+ * side by side: how long it took in each arm, and how many runs of each arm passed every check,
+ * each count with its own number of runs. The second says whether the counts are a difference.
+ * The third says what the time is: recorded for every run, and no outcome named beforehand.
  */
 export function headlineSentences(round: RoundView): string[] {
   if (round.scores === undefined) return []
   const withLayer = round.scores.arms['agent-layer'].all.passedAll
   const without = round.scores.arms.baseline.all.passedAll
-  const counts = `In ${roundLabel(round.name)}, an agent that had the agent layer built a screen that passed every check in ${countOf(withLayer)} runs, and an agent that had only the packages in ${countOf(without)} runs.`
+  const seconds = { withLayer: round.work['agent-layer'].seconds.median, without: round.work.baseline.seconds.median }
   const work = workSentence(round)
-  return [counts, overlapSentence(round), ...(work === '' ? [] : [round.scores.intervalsOverlap.all ? `What it does show is how the work went. ${work}` : work])]
+  if (work === '' || seconds.withLayer === null || seconds.without === null)
+    return [`In ${roundLabel(round.name)}, an agent that had the agent layer built a screen that passed every check in ${countOf(withLayer)} runs, and an agent that had only the packages in ${countOf(without)} runs.`, overlapSentence(round)]
+
+  const asOften = withLayer.passed === without.passed && withLayer.total === without.total
+  const passed = asOften
+    ? `passed every check as often: ${countOf(withLayer)} runs with the agent layer and ${countOf(without)} runs without it`
+    : `passed every check in ${countOf(withLayer)} runs, against ${countOf(without)} runs without it`
+  const lead = `In ${roundLabel(round.name)}, a run with the agent layer took a median of ${numberOf(seconds.withLayer, 0)} seconds against ${numberOf(seconds.without, 0)} seconds without it, and ${passed}.`
+  return [lead, overlapSentence(round), `How long a run took was recorded for every run, and was not an outcome named before the round. ${work}`]
 }
 
 /** The runs of a round that did not pass every check, among the ones that were scored or declined. */

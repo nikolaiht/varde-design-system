@@ -246,7 +246,12 @@ test('the files a run wrote are read for the page of its task, and for no other 
 
 test('the headline gives each arm its own number of runs, and no other number of runs is in it', () => {
   const sentences = headlineSentences(roundOf('prove-2'))
-  expect(sentences[0]).toBe('In prove 2, an agent that had the agent layer built a screen that passed every check in 1 of 1 runs, and an agent that had only the packages in 1 of 3 runs.')
+  // The time of a run and how often a run passed, side by side in the first sentence.
+  expect(sentences[0]).toBe('In prove 2, a run with the agent layer took a median of 50 seconds against 200 seconds without it, and passed every check in 1 of 1 runs, against 1 of 3 runs without it.')
+  // The same count in both arms is said as that.
+  const round = roundOf('prove-2')
+  const same: RoundView = { ...round, scores: { ...round.scores!, arms: { ...round.scores!.arms, baseline: round.scores!.arms['agent-layer'] } } }
+  expect(headlineSentences(same)[0]).toBe('In prove 2, a run with the agent layer took a median of 50 seconds against 200 seconds without it, and passed every check as often: 1 of 1 runs with the agent layer and 1 of 1 runs without it.')
   const text = sentences.join(' ')
   expect([...text.matchAll(/\b\d+ of (\d+)\b/g)].map((match) => match[1])).toEqual(['1', '3'])
   expect([...text.matchAll(/n = (\d+)/g)].map((match) => match[1])).toEqual(['1', '3'])
@@ -257,7 +262,7 @@ test('whether there is a difference is said as the scores say it, and never othe
   expect(overlapSentence(roundOf('prove-2'))).toBe(
     'The 95 % intervals of the two arms overlap (22 % to 100 % with the agent layer and 11 % to 78 % without it), so this round shows no difference in how often a screen is correct.',
   )
-  expect(headlineSentences(roundOf('prove-2'))[2]).toMatch(/^What it does show is how the work went\. /)
+  expect(headlineSentences(roundOf('prove-2'))[2]).toMatch(/^How long a run took was recorded for every run, and was not an outcome named before the round\. /)
   // The same shares in a round whose scores say the intervals do not overlap.
   const apart = overlapSentence(roundOf('prove-1'))
   expect(apart).toContain('do not overlap')
